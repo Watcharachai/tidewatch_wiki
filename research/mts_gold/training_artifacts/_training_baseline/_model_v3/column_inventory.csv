@@ -1,0 +1,150 @@
+column,origin,null_rate
+decision_at,unchanged v2.1,0.0
+close,unchanged v2.1,0.0
+ma5_current,unchanged v2.1,9.345139359390698e-05
+eligible,unchanged v2.1,0.0
+y_h1,unchanged v2.1,0.10753919117818844
+baseline_h1,unchanged v2.1,7.008854519543022e-05
+u_h1,unchanged v2.1,0.10753919117818844
+y_h2,unchanged v2.1,0.10753919117818844
+baseline_h2,unchanged v2.1,4.672569679695349e-05
+u_h2,unchanged v2.1,0.10753919117818844
+y_h3,unchanged v2.1,0.10753919117818844
+baseline_h3,unchanged v2.1,2.3362848398476744e-05
+u_h3,unchanged v2.1,0.10753919117818844
+y_h4,unchanged v2.1,0.10753919117818844
+baseline_h4,unchanged v2.1,0.0
+u_h4,unchanged v2.1,0.10753919117818844
+y_h5,unchanged v2.1,0.10753919117818844
+baseline_h5,unchanged v2.1,0.0
+u_h5,unchanged v2.1,0.10753919117818844
+log_return_lag0,unchanged v2.1,0.012288858257598767
+log_return_lag1,unchanged v2.1,0.012312221105997244
+log_return_lag5,unchanged v2.1,0.012405672499591151
+log_return_lag30,unchanged v2.1,0.012989743709553069
+vol5,unchanged v2.1,0.060206060322874566
+momentum5,unchanged v2.1,0.060206060322874566
+price_to_ma5,unchanged v2.1,0.0483143704880499
+vol7,unchanged v2.1,0.08391935144732846
+momentum7,unchanged v2.1,0.08391935144732846
+return_min7,unchanged v2.1,0.08391935144732846
+return_max7,unchanged v2.1,0.08391935144732846
+return_skew7,unchanged v2.1,0.08391935144732846
+return_kurt7,unchanged v2.1,0.08391935144732846
+variance7,unchanged v2.1,0.08391935144732846
+price_to_ma7,unchanged v2.1,0.07207438730930076
+vol15,unchanged v2.1,0.1782118075835806
+momentum15,unchanged v2.1,0.1782118075835806
+return_min15,unchanged v2.1,0.1782118075835806
+return_max15,unchanged v2.1,0.1782118075835806
+return_skew15,unchanged v2.1,0.1782118075835806
+return_kurt15,unchanged v2.1,0.1782118075835806
+variance15,unchanged v2.1,0.1782118075835806
+price_to_ma15,unchanged v2.1,0.1664602948391468
+vol30,unchanged v2.1,0.35133051421629324
+momentum30,unchanged v2.1,0.35133051421629324
+return_min30,unchanged v2.1,0.35133051421629324
+return_max30,unchanged v2.1,0.35133051421629324
+return_skew30,unchanged v2.1,0.35133051421629324
+return_kurt30,unchanged v2.1,0.35133051421629324
+variance30,unchanged v2.1,0.35133051421629324
+price_to_ma30,unchanged v2.1,0.3399528070462351
+bar_range,unchanged v2.1,0.0
+body,unchanged v2.1,0.0
+hour_sin,unchanged v2.1,0.0
+hour_cos,unchanged v2.1,0.0
+elapsed_minutes,unchanged v2.1,2.3362848398476744e-05
+session_open,unchanged v2.1,0.0
+mts_xauusd_15m_return_lag1,unchanged v2.1,9.345139359390698e-05
+mts_xauusd_15m_return_lag5,unchanged v2.1,0.00018690278718781395
+mts_xauusd_15m_return_lag30,unchanged v2.1,0.0007476111487512558
+btcusdt_15m_return_lag1,unchanged v2.1,4.672569679695349e-05
+btcusdt_15m_return_lag5,unchanged v2.1,0.00014017709039086044
+btcusdt_15m_return_lag30,unchanged v2.1,0.0004906198163680116
+mts9999_15m_return_lag1,unchanged v2.1,0.0014718594491040348
+mts9999_15m_return_lag5,unchanged v2.1,0.0015653108426979417
+mts9999_15m_return_lag30,unchanged v2.1,0.0023129219914491974
+v3_paxgusdt_close,new fetched source,0.0
+v3_paxgusdt_volume,new fetched source,0.0
+v3_paxgusdt_quote_volume,new fetched source,0.0
+v3_paxgusdt_trade_count,new fetched source,0.0
+v3_paxgusdt_taker_buy_volume,new fetched source,0.0
+v3_paxgusdt_taker_buy_quote_volume,new fetched source,0.0
+v3_paxgusdt_available_at,new fetched source,0.0
+v3_paxgusdt_age_minutes,new fetched source,0.0
+v3_btcusdt_close,new fetched source,0.0
+v3_btcusdt_volume,new fetched source,0.0
+v3_btcusdt_quote_volume,new fetched source,0.0
+v3_btcusdt_trade_count,new fetched source,0.0
+v3_btcusdt_taker_buy_volume,new fetched source,0.0
+v3_btcusdt_taker_buy_quote_volume,new fetched source,0.0
+v3_btcusdt_available_at,new fetched source,0.0
+v3_btcusdt_age_minutes,new fetched source,0.0
+v3_xautusdt_close,new fetched source,0.6640422400299044
+v3_xautusdt_volume,new fetched source,0.6640422400299044
+v3_xautusdt_quote_volume,new fetched source,0.6640422400299044
+v3_xautusdt_trade_count,new fetched source,0.6640422400299044
+v3_xautusdt_taker_buy_volume,new fetched source,0.6640422400299044
+v3_xautusdt_taker_buy_quote_volume,new fetched source,0.6640422400299044
+v3_xautusdt_available_at,new fetched source,0.6640422400299044
+v3_xautusdt_age_minutes,new fetched source,0.6640422400299044
+v3_sp500_close,new fetched source,0.0
+v3_sp500_volume,new fetched source,0.0
+v3_sp500_available_at,new fetched source,0.0
+v3_sp500_age_minutes,new fetched source,0.0
+v3_nasdaq_close,new fetched source,0.0
+v3_nasdaq_volume,new fetched source,0.0
+v3_nasdaq_available_at,new fetched source,0.0
+v3_nasdaq_age_minutes,new fetched source,0.0
+v3_dow_close,new fetched source,0.0
+v3_dow_volume,new fetched source,0.0
+v3_dow_available_at,new fetched source,0.0
+v3_dow_age_minutes,new fetched source,0.0
+v3_nasdaq100_close,new fetched source,0.0
+v3_nasdaq100_volume,new fetched source,0.0
+v3_nasdaq100_available_at,new fetched source,0.0
+v3_nasdaq100_age_minutes,new fetched source,0.0
+v3_russell2000_close,new fetched source,0.0
+v3_russell2000_volume,new fetched source,0.0
+v3_russell2000_available_at,new fetched source,0.0
+v3_russell2000_age_minutes,new fetched source,0.0
+v3_nikkei225_close,new fetched source,0.0
+v3_nikkei225_volume,new fetched source,0.0
+v3_nikkei225_available_at,new fetched source,0.0
+v3_nikkei225_age_minutes,new fetched source,0.0
+v3_hangseng_close,new fetched source,0.0
+v3_hangseng_volume,new fetched source,0.0
+v3_hangseng_available_at,new fetched source,0.0
+v3_hangseng_age_minutes,new fetched source,0.0
+v3_straits_times_close,new fetched source,0.0
+v3_straits_times_volume,new fetched source,0.0
+v3_straits_times_available_at,new fetched source,0.0
+v3_straits_times_age_minutes,new fetched source,0.0
+v3_ftse100_close,new fetched source,0.0
+v3_ftse100_volume,new fetched source,0.0
+v3_ftse100_available_at,new fetched source,0.0
+v3_ftse100_age_minutes,new fetched source,0.0
+v3_dax_close,new fetched source,0.0
+v3_dax_volume,new fetched source,0.0
+v3_dax_available_at,new fetched source,0.0
+v3_dax_age_minutes,new fetched source,0.0
+v3_cac40_close,new fetched source,0.0
+v3_cac40_volume,new fetched source,0.0
+v3_cac40_available_at,new fetched source,0.0
+v3_cac40_age_minutes,new fetched source,0.0
+v3_eurostoxx50_close,new fetched source,0.0
+v3_eurostoxx50_volume,new fetched source,0.0
+v3_eurostoxx50_available_at,new fetched source,0.0
+v3_eurostoxx50_age_minutes,new fetched source,0.0
+v3_asx200_close,new fetched source,0.0
+v3_asx200_volume,new fetched source,0.0021260192042613837
+v3_asx200_available_at,new fetched source,0.0
+v3_asx200_age_minutes,new fetched source,0.0
+v3_kospi_close,new fetched source,0.0
+v3_kospi_volume,new fetched source,0.0021260192042613837
+v3_kospi_available_at,new fetched source,0.0
+v3_kospi_age_minutes,new fetched source,0.0
+v3_shanghai_close,new fetched source,0.01670443660491087
+v3_shanghai_volume,new fetched source,0.01670443660491087
+v3_shanghai_available_at,new fetched source,0.01670443660491087
+v3_shanghai_age_minutes,new fetched source,0.01670443660491087
