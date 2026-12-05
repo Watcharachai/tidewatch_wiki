@@ -1,0 +1,2147 @@
+{
+  "as_of": "2026-11-07T00:00:00+00:00",
+  "created_at": "2026-11-09T15:35:22.878960+00:00",
+  "target_mts_bars_sha256": "14dff77e838767c53e2db93eaab1613180ba4ed823a5082facbc8b29dbf4420e",
+  "inventory": [
+    {
+      "name": "mts_xauusd",
+      "timeframe": "15m",
+      "rows": 43257,
+      "first": "2024-12-31T17:00:00+00:00",
+      "last": "2026-11-06T20:45:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "mts_xauusd",
+      "timeframe": "1d",
+      "rows": 478,
+      "first": "2025-01-02T00:00:00+00:00",
+      "last": "2026-11-06T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "mts_xauusd",
+      "timeframe": "30m",
+      "rows": 21381,
+      "first": "2024-12-31T17:00:00+00:00",
+      "last": "2026-11-06T20:30:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "mts_xauusd",
+      "timeframe": "60m",
+      "rows": 10440,
+      "first": "2024-12-31T17:00:00+00:00",
+      "last": "2026-11-06T20:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "mts_xauusd",
+      "timeframe": "7d",
+      "rows": 96,
+      "first": "2024-12-30T00:00:00+00:00",
+      "last": "2026-10-26T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "xautusdt",
+      "timeframe": "15m",
+      "rows": 21640,
+      "first": "2026-03-26T14:00:00+00:00",
+      "last": "2026-11-06T23:45:00+00:00",
+      "volume_rows": 21640
+    },
+    {
+      "name": "xautusdt",
+      "timeframe": "30m",
+      "rows": 10820,
+      "first": "2026-03-26T14:00:00+00:00",
+      "last": "2026-11-06T23:30:00+00:00",
+      "volume_rows": 10820
+    },
+    {
+      "name": "xautusdt",
+      "timeframe": "60m",
+      "rows": 5410,
+      "first": "2026-03-26T14:00:00+00:00",
+      "last": "2026-11-06T23:00:00+00:00",
+      "volume_rows": 5410
+    },
+    {
+      "name": "xautusdt",
+      "timeframe": "1d",
+      "rows": 225,
+      "first": "2026-03-27T00:00:00+00:00",
+      "last": "2026-11-06T00:00:00+00:00",
+      "volume_rows": 225
+    },
+    {
+      "name": "xautusdt",
+      "timeframe": "7d",
+      "rows": 31,
+      "first": "2026-03-30T00:00:00+00:00",
+      "last": "2026-10-26T00:00:00+00:00",
+      "volume_rows": 31
+    },
+    {
+      "name": "btcusdt",
+      "timeframe": "15m",
+      "rows": 64828,
+      "first": "2024-12-31T17:00:00+00:00",
+      "last": "2026-11-06T23:45:00+00:00",
+      "volume_rows": 64828
+    },
+    {
+      "name": "btcusdt",
+      "timeframe": "30m",
+      "rows": 32414,
+      "first": "2024-12-31T17:00:00+00:00",
+      "last": "2026-11-06T23:30:00+00:00",
+      "volume_rows": 32414
+    },
+    {
+      "name": "btcusdt",
+      "timeframe": "60m",
+      "rows": 16207,
+      "first": "2024-12-31T17:00:00+00:00",
+      "last": "2026-11-06T23:00:00+00:00",
+      "volume_rows": 16207
+    },
+    {
+      "name": "btcusdt",
+      "timeframe": "1d",
+      "rows": 675,
+      "first": "2025-01-01T00:00:00+00:00",
+      "last": "2026-11-06T00:00:00+00:00",
+      "volume_rows": 675
+    },
+    {
+      "name": "btcusdt",
+      "timeframe": "7d",
+      "rows": 95,
+      "first": "2025-01-06T00:00:00+00:00",
+      "last": "2026-10-26T00:00:00+00:00",
+      "volume_rows": 95
+    },
+    {
+      "name": "sp500",
+      "timeframe": "1d",
+      "rows": 464,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "nasdaq",
+      "timeframe": "1d",
+      "rows": 464,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "djia",
+      "timeframe": "1d",
+      "rows": 464,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "us_yield_3m",
+      "timeframe": "1d",
+      "rows": 463,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "us_yield_2y",
+      "timeframe": "1d",
+      "rows": 463,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "us_yield_10y",
+      "timeframe": "1d",
+      "rows": 463,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "us_yield_30y",
+      "timeframe": "1d",
+      "rows": 463,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "vix",
+      "timeframe": "1d",
+      "rows": 478,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-05T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "usdthb",
+      "timeframe": "1d",
+      "rows": 460,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-10-30T00:00:00+00:00",
+      "volume_rows": 0
+    },
+    {
+      "name": "wti_oil",
+      "timeframe": "1d",
+      "rows": 460,
+      "first": "2024-12-31T00:00:00+00:00",
+      "last": "2026-11-03T00:00:00+00:00",
+      "volume_rows": 0
+    }
+  ],
+  "mts_requests": [
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/symbols?symbol=XAUUSD",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/3e61379dec0b6225726d538758edaf4d86e90eed4c22dae9bba403babb972de4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:26.810718+00:00",
+      "response_sha256": "96d3bfb3e5c764c899f86261fd56e8f577c7cd6af6872e2d2679f8225eb03ac0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1735664400&to=1736269199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/30dcac569599e711239fd6e70e7b873b2a9a858a9e5e8fedc2eca05f2d386d91.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:31.815337+00:00",
+      "response_sha256": "abc041a350316ebc2ff481ad2d6b836199651ccef74f44678bce3fd727045ebc"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1736269200&to=1736873999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/42bf710646dab5777818122680b43ab9281aaa3d43082e642896fe82ea5811b3.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:33.430322+00:00",
+      "response_sha256": "9a3fb5733832d66affe4e1ba05eaaee823d43ade4cfa76716b95edb713676eb2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1736874000&to=1737478799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/4b04f9e7dd1cd72d502014f1b183b560ab65e9530e3338de14d7b74231679ec6.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:36.521755+00:00",
+      "response_sha256": "c072118a45f2b0a500dbb2329120604994f9b37af3d7e55603b77707968d6bed"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1737478800&to=1738083599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/9a84255a094f38bf2b97c8d114541a608350f49e4fc7343746b3db2a1c0cc86f.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:39.393731+00:00",
+      "response_sha256": "c4fc15dc9a45ab90a5df7f288fb68f2f05053672005f9fe6e763d8d8da064b17"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1738083600&to=1738688399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/10a4bc0d8ce5ee5426ac76f4d64ad0586274973a7c134c3780fd53b7fb4ede78.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:41.137053+00:00",
+      "response_sha256": "9ca38c07dee46ece61c2a39e7c7626247b70b670a7739c1fef394374e905cc93"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1738688400&to=1739293199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/605a651c20120d059ae3d6d897c75b387825ae4e24be6a45b59d09a2ca8cb12a.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:43.788194+00:00",
+      "response_sha256": "62ed66785b0fd36a5b1c54fa21237b26861b171efe9afcb08567f1cd3fca26b5"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1739293200&to=1739897999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/8a52edd9c8c06889411fcc396e8c0fb33de163863a7f977cca5dc6eeb37f15bd.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:44.594108+00:00",
+      "response_sha256": "6521505cf823363370f164530816014df6527f8fd107b579908ab22af6499aa2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1739898000&to=1740502799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/954199cbb673245177f88b4e7d2f923f464463677365f8fd73066e0b613c8cd4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:45.976466+00:00",
+      "response_sha256": "4ae87a5f47b430b34411b9e77fe544ba3e47e0f83d5496cb5810fdba41ffe4b3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1740502800&to=1741107599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/6b79a532ff4f6b8ab31b1b290cce6e448922b6a6a15ee2141a849f900b7dd379.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:46.802647+00:00",
+      "response_sha256": "7e0575869202d595184cd30d1848eb3ea4737359f79e323058f227f9d2f57fa9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1741107600&to=1741712399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/c45968eaec67fd2de2d831a33d3c308519adaacebc29dc5bdaaa90d47ba121e4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:47.330728+00:00",
+      "response_sha256": "c65c8cea0813daaf75b3d61c92944b94debadefab1885d6a752741e4aa907fcc"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1741712400&to=1742317199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/f1222cec8cf316b1c519d6f63cf9d441313a4cb8dc4874121bafa8af6c5da837.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:48.085874+00:00",
+      "response_sha256": "03da8c3aec3bba7ceb17aa7ffeadd5b0d9e82c2595c9e34a87500bf550b2c368"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1742317200&to=1742921999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/147e3e209806d7def2ae11f5484533dc3a2f3223af958c0c8e8e2cd5a69458d0.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:48.593082+00:00",
+      "response_sha256": "707e90baebf04753f5972c8aa514f6c7008cff8be66a25bbdd7f5296be0f682d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1742922000&to=1743526799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/a991327dc31bbcdc5b226f0ee093ab5f500c5dab8db6e72e44938dde6d480d4b.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:50.086652+00:00",
+      "response_sha256": "a08d47ba9f4672889747d10519cd6c554a6525c545358cdb2407309eaec1fdfe"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1743526800&to=1744131599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/ddfb84d5a0ef430db38a07dd2c6f8d34c91a0b4e2ed41bf55e75f9ffb0a7e966.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:51.406608+00:00",
+      "response_sha256": "fc93c9a0cf0405907b3c05da58b09f357ccd9be7c3bdf63e4d32fe035a2a9bc3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1744131600&to=1744736399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/b41d33dafdc3b3a5d74efbc1dea43eb95dda6bf59866f4f883fef3ff97a6b8ca.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:51.895249+00:00",
+      "response_sha256": "b85b0f2b8701dafa223db46e2d9fff7c2bd1d81cb91e0b137b999a88f720fbbf"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1744736400&to=1745341199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/81de604b5b8e800aa05641c568ee19a23a81a49a2ae88ac1b6950abd29da1978.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:54.990908+00:00",
+      "response_sha256": "e16e7ca85e1edffcd9e7789c729cc37ed7bca2fa25ffef66e36da7ac8738c408"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1745341200&to=1745945999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/c51e72a2d0cf76d9c6c9c857a001e9a27953b2a672eaa6faac318937929be37f.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:57.305638+00:00",
+      "response_sha256": "5e9a942308a2d9e21081fc4a19700dd882727dab0a545027f4feb044fc64edea"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1745946000&to=1746550799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/88ca1ab887ab2c184c48c5c7d9bdc775126f292694b24e0c6e24cc4fbf02d207.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:57.779440+00:00",
+      "response_sha256": "d6c6627f4f0603299bb902b13657475a8ef4dc7084d62d67ff8ef5750590b5ef"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1746550800&to=1747155599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/b9afa278afc482b8ddf4ee8168d1a6d6ce2e688f1afb13c9703ee107d8a0a8a0.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:31:59.018240+00:00",
+      "response_sha256": "b8db55f7e6c2a6782dc17892d94be68ddc9ac22ef894d8b5984174c6e76483c3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1747155600&to=1747760399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/777e9d7a3cc86021f1b03ad2685d43fe4fb2f58b720a95cfaeec0b3a277bf8a2.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:00.332753+00:00",
+      "response_sha256": "1f7d2ecc87bba5e6bdc640131e894e3482309ab4930fc07013c2aeb14451ca16"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1747760400&to=1748365199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/fb144c93093aca3abe8c85ba2a97860b8baa76334c990e64a700022e06ce6592.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:02.828989+00:00",
+      "response_sha256": "b9e40f2e9c53233312b302f6af6a7052080709403de0b1897b316541c3feb76c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1748365200&to=1748969999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/ae8f502b7507622566844e2946820cdda80cec1f1448aef728f157e87541a7e4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:03.401041+00:00",
+      "response_sha256": "d2ea500cb7c390b7e00a89bea29381a2a046c43201b0a69b0246a945f7625cda"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1748970000&to=1749574799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/e5d6e2cd885efb05bd9e1e40330d102cc31720680ab178e6cb1fbc244a7ac987.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:05.846719+00:00",
+      "response_sha256": "da5f311bbab5dc9c3fbe069ea86e84e03a39354bf15e0c6fb83b643b672a6328"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1749574800&to=1750179599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/997aa2b60cc55608db56b22e880409dfd417b7f1eb5494569afbcd23c11421b4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:07.319640+00:00",
+      "response_sha256": "2bfc320caff26360633595bd9d30c2d8dd95bfce2ac80c3a1dc97263e0fee511"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1750179600&to=1750784399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/69f1acf98d6d815027e3ee326b3134964d8854254286801c796f2af72421aee4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:07.821110+00:00",
+      "response_sha256": "89b3ed490d28ee0ed1fdde876067975b0972381a93e4dd35209bb87893b920e2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1750784400&to=1751389199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/7a560560904bee4b59b94e0f55ab5ffcebab688fee1f1d65bbd92f92cbc548b8.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:10.083697+00:00",
+      "response_sha256": "7e3b91369f72b328e87072d89490aef440c01159f776f0a5af867f7d60fc2392"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1751389200&to=1751993999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/b7f32405cb14e62cbf27af5a051912662d6a2879a149ca0bf4cf87ae091064ea.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:11.652322+00:00",
+      "response_sha256": "f81660df0f5e0a44199b8c77bde9ac5a4dd6d904ddec037704799719677b6ea8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1751994000&to=1752598799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/c659d890ffecdb689b3d755fdc1f54974c4fc60f0d59c66ec7a1f2d3c1e26fc4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:12.436586+00:00",
+      "response_sha256": "e62c217b5b2128d8934e4abcd57eb65c3d465450e6bd03a4e39268e473f4630b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1752598800&to=1753203599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/a69dadad5947f9b60e91e42d3972726ae5a362859062180f0be70451995da8a3.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:13.282665+00:00",
+      "response_sha256": "af19c7bae657b3ce966fcb07a70dde19ed8ee6d9ff059254b88ff0ad16e7bc71"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1753203600&to=1753808399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/508d7a08031fe6436426cc5e08196c45c5105d4279fad928845d13971759886c.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:14.634178+00:00",
+      "response_sha256": "f242765f712b898b4e5586eb13c976868f8404df3582a4c33294322cdc4e7ba8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1753808400&to=1754413199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/dc058b8030afb221acdfc2751f38ab4c269cf317876dd2545c634b51ba4a3de1.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:15.391647+00:00",
+      "response_sha256": "1efd5e2db0eeace2a3147f1bd31716ea94c46c5f4500e8b78b7a2d7589bab588"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1754413200&to=1755017999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/d1063c5d36c4da8a509fccdc5dabfee3e9ee1c7ada17c3dd3cbb29c5a1b0c9da.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:16.168593+00:00",
+      "response_sha256": "d5367cdcbea0eba3163767d75dabd9e5328bdf85f6edce207c926a4dd1b669a3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1755018000&to=1755622799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/5175b2d36689ddc0d499506d349ba037d3109c7cadc52bbcf0314971088d79e5.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:16.692335+00:00",
+      "response_sha256": "04a4435c37cdbf55b06bef4e57498919c843ef574b2710d55c795bc2cc485f70"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1755622800&to=1756227599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/16b3aab645120542605115d52da1f03db9d3ca4503b3dc5d918b4569c17337fc.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:17.190823+00:00",
+      "response_sha256": "33599788c64894b3d08891a77fecfda924015cc8221f7e2c9fdf0f0c2e5a26e1"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1756227600&to=1756832399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/4628e9d947692d14b941f5b08cc82bf928f933dfe086bd0e7525d936834ee44d.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:17.962351+00:00",
+      "response_sha256": "3882ce501faa5216e94d77ed1c9f8df323e653d74a47d900a5be5a228e6fa6db"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1756832400&to=1757437199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/1a7301ff8350302d49102bac35dab34d601e56cf0e4efb5fd390a16c8f0439f5.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:19.685723+00:00",
+      "response_sha256": "1c76989f14280567e3538657262250fe17b63b38a9b889a1bf2beac96fba3a52"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1757437200&to=1758041999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/eb45baa8b42629110ff05cead738548dd79567840264cac0befb2fa496215502.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:20.441760+00:00",
+      "response_sha256": "ae16d777fe92ff3fc01f034a80008d7be475b26998019c1e1c36cdbe78e17e0b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1758042000&to=1758646799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/83bf5038c0a46d56cd53a1f3acf023eb19b3e2922c066db55d3e2ed83879568c.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:21.183538+00:00",
+      "response_sha256": "20da3c6b8a953e419691092817e818dcfa7e243f2eddbb225ba4a77c7d325564"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1758646800&to=1759251599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/365cd63c28ea30ea3d0e7aa9488af23987f6fcac14c6680359add49c933407fd.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:22.000048+00:00",
+      "response_sha256": "5239bbbd2205027d26912f478364264ac11d49f8d4663452b14c062588a492e0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1759251600&to=1759856399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/160d80d4a71f0ba13370d2e28875b15e7e2732cdd8711768a9fbfc64add2501d.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:24.419713+00:00",
+      "response_sha256": "6c6d0aff965c00a5f8834d091328e0469698f87097e2794fdcde38d17488ff8b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1759856400&to=1760461199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/c201e1ac78cd10c58350347f8e119b216c6ee2b74176abc1407454a111386794.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:25.218791+00:00",
+      "response_sha256": "87ff641684ebd0e6ecde7c0dcde6080226903d6237e362afbdf2846c6613b019"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1760461200&to=1761065999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/44050357147c4f0bfa113990f1ab1fddce73b8c86c99157ef25c11f12466bb88.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:26.047734+00:00",
+      "response_sha256": "520a8a5312e52f7fa384cdf77b81539ed26faa21f96c0d5faaa896cd9b4b2275"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1761066000&to=1761670799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/982f26f61a261a056cbab498acaa829754b1ab426456294690dd83c6b294a52f.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:26.859377+00:00",
+      "response_sha256": "94aaf18fc93d0cf5e8775daf4d31461843840e788622b346fbc84382a610c4d2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1761670800&to=1762275599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/123eadee0358828259480bc7b4b0251bfbcf46bbb4da72377cbb52ec95319674.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:27.663545+00:00",
+      "response_sha256": "bd424b2a6e83519cd92493abba2c951dcb9c7ad7eface2faed8cbdfda6c3fee8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1762275600&to=1762880399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/d279a5c71a977bf2365a7707260dcadb405d40a492539350f68251cd9b84b57e.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:29.030886+00:00",
+      "response_sha256": "b57d6981ad046c7ab16940e741b3c9bd7b90cebb882223a9ffd55e6a0d4a862c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1762880400&to=1763485199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/98b8bb4f4aad704efc6c9066b8c0c199a7fa30d4c79d1c04cece14cbf5c2c63e.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:29.865806+00:00",
+      "response_sha256": "b754e7a64f29cc42ddf15fe57d1fd4349abefb0885d4e886977be20448ed34b7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1763485200&to=1764089999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/8ebb9895d5f6b0e01b0baa285aac683eddcf96e68cf7ba70551dc36bd103fe04.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:30.750478+00:00",
+      "response_sha256": "0bd40cb65de0ba1dd3e3c6ba6f15ffaa10010c54ec79936abf14fbfb238d4bc9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1764090000&to=1764694799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/44f3c86409cfbbc41242a760b0c48fa0e97d5e3bf626eb2d114d8c88ef0d91a7.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:31.511174+00:00",
+      "response_sha256": "5cf18345b5289255fb4dfc33475b4cb87f62e6de7113d2809f70effc181c3f3c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1764694800&to=1765299599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/a880ed7a01ec7065c9f89afb3343aafcac595d8b70d68d6d8c439527aabaf264.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:32.307286+00:00",
+      "response_sha256": "1e1b6478d03ff8fafa895eea17fac5a5b036f85c7968348efda1041371b433d7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1765299600&to=1765904399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/f92d7e6dbfaace53e39959521ebd1f89a7eb182b1568a32f7f6cbacbcfd8a5bb.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:33.147892+00:00",
+      "response_sha256": "5d205be990531dea0478aba63e1af009075f806622100dd35822b0fb77f6c242"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1765904400&to=1766509199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/e778b2bc0452eb96bd3257d0007629d60326271f6041377e70d3868c37990ee3.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:33.972114+00:00",
+      "response_sha256": "70b15617e4e5c9ddc64de4e221dc21d9ede88706c5f677264df5d928c98d63df"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1766509200&to=1767113999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/195e135acd62e9084d6daa0993e8b9774ddc40625d549cffdb294ab6852b0b07.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:34.779162+00:00",
+      "response_sha256": "f67d53388d3fd0e134a84a41ffd280ac8de7bdd97ee16636b1ce6c36459cdcb9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1767114000&to=1767718799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/8d25a79a5ddff47d0d2d398b05e063be0f0987753b9f7859d59460f19e1cbe65.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:36.202536+00:00",
+      "response_sha256": "8ddf0008221655ecb87cd838b172e320f868c283638e288005b7b8d351ba2a0e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1767718800&to=1768323599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/eed989a342298ffddf863f058e741c7cdfb52ab9a53df778a5ef508bcec2bcd1.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:37.057231+00:00",
+      "response_sha256": "967bec07ec88587a0c10be26268864fa835fc025f585fbabf38a11048dde887f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1768323600&to=1768928399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/70305d835f00c22a38e689dd39262cd7a39220ec44be9f47319369f3c97d68b4.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:37.856636+00:00",
+      "response_sha256": "da0bbf1d9a32a49a1b240f71097d6727da108042071b6c7175fa8eb2ab58f73e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1768928400&to=1769533199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/bf73744dc34f13d55a237896adeff0597637af4170f9720209c22ddf075761d3.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:38.655054+00:00",
+      "response_sha256": "eaad6029ec033cf0eec890ba01c1966cbbbf4568d4852290065e10edcab56e28"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1769533200&to=1770137999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/af445be1d2f54e0f8d96b694dd37c62fdccaadb0d9d368de00fe062d1678875c.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:39.521909+00:00",
+      "response_sha256": "23a769655e99453ce4280bd71192336f86c89107998539993409743c1c47d16b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1770138000&to=1770742799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/baf630b98c979fb1d1a19d873795049a6dae64fce08684fab8f99301f53ebc31.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:40.320019+00:00",
+      "response_sha256": "6de4c91ae46b0daca1b4e2a410a9fef0518bc71e77284cc951c578f70bf5926f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1770742800&to=1771347599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/95bc024e9aedce106b919df8f013a988848061d5a6b9ddcb1b35f02002565cd5.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:41.141242+00:00",
+      "response_sha256": "aede5bcebe99a19f13a82b511aecc674cd71136f90b167aff7828c22e8c8bf8f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1771347600&to=1771952399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/aadc4c155d0b86fa2430c5b732aa2312ec25d2efa97f18ff99823a3eaf9bff21.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:42.533810+00:00",
+      "response_sha256": "62ab30682ff3cb35d70efb9eef88865630605cd806cc593fc771ba31fb1e361a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1771952400&to=1772557199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/c243cba20ceec0db964261136639287af4da990cb9eb8f70995f0213a98fb6ba.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:43.332390+00:00",
+      "response_sha256": "07d1726611644acb79303c6ccb314e4478ef2d681e4b4a6acbe5fbe3adf0966b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1772557200&to=1773161999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/7dddd04fceac05d15e5a76ac7d709ef3a74d32cce82709c3eead7d456cf190b8.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:44.150150+00:00",
+      "response_sha256": "2b72c5edbcd891b6257c3f5c45eca84df466c0a32b7f9074effd7e02c44470a0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1773162000&to=1773766799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/73c11933490c262975404edf91649eef640a52cb03ebbc137811a40a56c3ee1f.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:44.966084+00:00",
+      "response_sha256": "c4fea4775db87786ec9491de9d361bba24b2afc315bd4b59d864dae0752e6e78"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1773766800&to=1774371599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/48fecd81df51d35c5a9a38a76c6ef13101f441241a0ce312a4b55ffceb177329.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:45.797249+00:00",
+      "response_sha256": "e7a2498d4ca326aaf1b06c295d992f7a9042de8e48cc1e44ed80a4787af2d7c8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1774371600&to=1774976399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/b5d649c74cce578f9678a041dae59be2db8d3e17d19e357e519ff95d8c8c1759.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:48.148360+00:00",
+      "response_sha256": "f7d9c9463fd8d753ad84663b4e3db5f15ba0fce48dec254c1ee1859787ead381"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1774976400&to=1775581199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/81e964a37d224f9abcbe8e72769a2497baea7a83adcd5c6a5332623716157da0.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:49.022808+00:00",
+      "response_sha256": "e48cb40f4bf0e52478dcf137f042c9f5f08d855fdc42dc89ebe70574dac08dd9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1775581200&to=1776185999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/819b20fc22b70701a1b6a3b8d85ddc70b8de90a1771d5febfac02072a9d257c6.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:51.591397+00:00",
+      "response_sha256": "731ad5e792a2056d7ce65abca1bf593232d41302846a7ca22314c8f1b0371586"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1776186000&to=1776790799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/73b5301ab1f06f9544bdcace1be51262b090886279428bba86279d974b1742bf.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:53.115819+00:00",
+      "response_sha256": "9372b124e4a42b707415ca96510cff12164e6897e5a163ae56991b758f26e7d2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1776790800&to=1777395599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/1eb065f88b93d6e21405bf166a149fe42e8f8746ec29b567c185d0176ef1ecd8.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:54.524149+00:00",
+      "response_sha256": "98e870b4ebaea46cadc532b08f551d9521bba47f21518cf5a0affefc4e462c6e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1777395600&to=1778000399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/5e622de8a7cba296c00a91992a8f379ce2b20483dbd8dc26dc4e4630bb86c930.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:55.336469+00:00",
+      "response_sha256": "269e2642963f45cd98cf92bc4782630e087f078f8b7d5377872f9c1f9b459f0b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1778000400&to=1778605199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/963047a03256f46395f80d6d454fec34a4f025381170c1a39be8122f0c7ee0d9.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:56.145535+00:00",
+      "response_sha256": "a67f85fecaad44a793ab12a333b8fa89d61d612a666fa6de6178661f2ff14084"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1778605200&to=1779209999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/2ca07273629616e333df53a6a8ed8ff76de5d74b0bb195d2f5b36023f66b6a14.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:57.598283+00:00",
+      "response_sha256": "c90ea15ce21857359f37be9c2305f8a5956558752e672c1aa782c5956d7fe0f3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1779210000&to=1779814799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/10a8acb0a0f2abebb08abfbcb7c322d33f563c66c29bbcf15b3e1ae795a11544.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:32:59.462656+00:00",
+      "response_sha256": "2e052f48e8cd5143b29bb974ff91522600bfa0f64e619fe62d63797f81266086"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1779814800&to=1780419599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/db95ba99ec5bbaa55dd52167d96d5f313df7660a45a482da23e986da625ae2de.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:00.231157+00:00",
+      "response_sha256": "e6d4c287c8b0c9f7ba2bd8404050ac479dcb082fa08d31e6cb0f0488c10bf961"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1780419600&to=1781024399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/7f06a01239b139418098730881a0aa60528c560039f50d9f11c65d26f92e8b82.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:02.933738+00:00",
+      "response_sha256": "1dd815a6da6e07148325b67987d6d78da86218f5eb9b3070a7b6dce69c0c3447"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1781024400&to=1781629199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/ccc5752dbed99218c116651939323730e504e6842444fb0b641d8bee7353519c.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:03.426694+00:00",
+      "response_sha256": "da1d8061aeeb10ddebbe6049c09fa262fa1e8605e54c14b2266c363a55dea05c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1781629200&to=1782233999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/017c05f9dcd94819dfd12702ebc6b2a9d0b3c6073c65d226c3fdb99b83ec354c.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:04.749419+00:00",
+      "response_sha256": "924d2831a7b70a8d4b9c99847b85dc9a6ddbbba126d00c2d72879ca439719aca"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1782234000&to=1782838799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/e00b3930183a4009cffcb5d1073e91f955b38727be9ae4b3a1af8520d1e8bf17.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:05.241165+00:00",
+      "response_sha256": "2157e366b254eead560fd90cabc51001bc8ccbdf8a1c94eafa1af4713923d021"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1782838800&to=1783443599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/9f11141638d03e07ba9499fc51ca2390b187a8265ddb948870e0de01b807c217.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:06.048633+00:00",
+      "response_sha256": "8f7f48e7703b10847ce6bb1e0d16c58b0226ab859de957b921ae8cc2eb430007"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1783443600&to=1784048399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/048452d2771feab106e8eefd93c416cb0659ec6be72ab94929a1c0d8969fbe4b.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:09.461837+00:00",
+      "response_sha256": "7e74dca0a3c3c42ea0ed883b1f333d621ac64d8ac1e10d39e07a5d5b30539773"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1784048400&to=1784653199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/fea886f7cce5df8dbdffe1fe10bf403d70cb82fb28c0dce5433d27277bb80a14.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:10.261876+00:00",
+      "response_sha256": "6014983d4ca08b31d4f9788e87bcecee7acc6ef3cc4f6e865c5cd140a3c4ce1d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1784653200&to=1785257999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/a66a5feb5fcf26fce696be006b236d09fbfc419b766f0a5b6b8a80b17721c588.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:11.112622+00:00",
+      "response_sha256": "caad58b08690af4849cfea0ea6bfca12d148363cfb547aff190d9e732c35bca9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1785258000&to=1785862799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/529cb4832ff002308a2dc449d61e21ba1db73d2f42931a7b022b16891b18eda8.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:11.646272+00:00",
+      "response_sha256": "8e08fcfe0d077c83ffbb7830189802fde8efdeb521a5eb16e67f0d1a2b3d131f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1785862800&to=1786467599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/2488d6bde0b158333d9c1c4b785eea7ada219dbef2c6504f6c5b9d1e76ab7d88.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:15.333712+00:00",
+      "response_sha256": "dc7a43565444e39b3381da3bc020f5d18b1c9f35716ee2a4464d9fc25750b6e3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1786467600&to=1787072399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/206af6f5a0a87b93ff8dcb0807686ed9c261c49c83f2f1912416bb8208108b11.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:16.149233+00:00",
+      "response_sha256": "df0ae1a8b2ccf46c27585caeea21f1187603eaea1754f4456bb367dbaa0000ab"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1787072400&to=1787677199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/a4b936685c838e5deaf562aa21f8ee33dcf40a735ac90934ca0856fe60139232.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:16.960016+00:00",
+      "response_sha256": "b4d88486b53cafe03688163e762517ce3cdcd6d2acb8b408e858e4909a6e2778"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1787677200&to=1788281999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/134da1def5e1ba72c08a4e6a8c52c0eba0115e54b7266edbfbc946df60b2f9da.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:18.412766+00:00",
+      "response_sha256": "e49e4a73f7172699c3c3447d2cfb346ba887ead4e937705c5722d495c0720e4e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1788282000&to=1788886799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/0870a77dc1d11d1cf7003cb22053d1160af608b5fce29cdf17636f0bf628fa2d.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:20.253012+00:00",
+      "response_sha256": "3f72cc24b427ed22889f877491f47ed1efd71ac302073d046b5ffe1749b86180"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1788886800&to=1789491599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/ed9750c55a4c3785e7b1b090547dc697bbdd3b1333d1d86a42caed43e7aa7d91.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:21.128485+00:00",
+      "response_sha256": "e418246760b08df186a73b5e1fd3c5462ef54ab493775e86bb2e792e3b47d6d2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1789491600&to=1790096399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/702103b988142184a863a62b66158e5a447774e6b5ee93bda0b82434357bb57a.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:21.710265+00:00",
+      "response_sha256": "0ba381d94e468970f91ca7c102399dfc653658ed4fbac55c257b9735abc8dbe3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1790096400&to=1790701199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/f764f6e254caedc2b4d67e249032e19f40769e64a6795f3784cad2854481ce39.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:23.135177+00:00",
+      "response_sha256": "ce07d6453ccbbfc1f422f968cb8fc1527e9eb0fac16c9ff7c367c152a3e4474e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1790701200&to=1791305999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/debb4b521e1bcbfe697dcc7366c8f86f8bea2498f09179db73130d246533f16a.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:24.697059+00:00",
+      "response_sha256": "86f01441e1928c1788d749a4779585a8e2370e17013af78f302a044aa9328645"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1791306000&to=1791910799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/97a113ce5bb024a0330b64e2864893b8864e4cb938ef8d90c0f9b4dc273a7e93.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:25.185669+00:00",
+      "response_sha256": "b82766bcf0e8871e5f8ea7508316cf9fc1ab64295d35b9c70a09c8313f5c0513"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1791910800&to=1792515599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/7e6ffc251fd60a4bc4eaa250ed09a4606237eeba67f137df238881d865727adb.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:28.771938+00:00",
+      "response_sha256": "3f61ff10b607086f622fe154005f88dcfacaefa660872b9712d0e400c40ca390"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1792515600&to=1793120399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/023c6ecf8d5dd8a72713f080feb2ffde32508fa65305a3a2bbdf1329640387f2.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:29.570478+00:00",
+      "response_sha256": "32b7d95e0c1d9948df7665a70f8bfea88bc8208e53058848a73227b8311f3abe"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1793120400&to=1793725199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/08c8f556e219b24fa5d0b209a65e198cc4bdf26f0ab9dc5e3372d111448901a0.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:32.754808+00:00",
+      "response_sha256": "76a0a9a55c33305eeeb0506293fb1a89cc939987b870f809cf9c2e820978f3f2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=15&from=1793725200&to=1794009599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/6e4f8c770677e4d81d74969ff09698df2993499d6e5863c8dce1fe0168828fd3.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:33.258487+00:00",
+      "response_sha256": "12d69f3e6eff693b3d2a987d2be6fa79e5c429d2111b9dabf05452436f84de95"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=1D&from=1735689600&to=1767225599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/485e85c3be01a9794a5319bb84756bc551de40a32a4eacc3fd68c5f7dfbe505f.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:35.091365+00:00",
+      "response_sha256": "aced65decad6c47165fa55e8b11f9269c79c0e5021976e853ad3abf66d88df67"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=XAUUSD&resolution=1D&from=1767225600&to=1794009599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/mts/ddf7a6e96486a9fe827f14608c9f3cc2e6c13c5e85c7f76e7675b451a768325b.json",
+      "cache_hit": false,
+      "fetched_at": "2026-11-09T15:33:35.675537+00:00",
+      "response_sha256": "979af38496b58cb890ae608af65643a8e4dcef8b9e2f07bac450b570b5fcdd8c"
+    }
+  ],
+  "http_requests": [
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1735664400000&endTime=1736269199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0ef0bfebbd95da26539357a7b265b5fb1e86983959ca1adfb1c73bbfbfff100b.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1736269200000&endTime=1736873999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/755a069e5fc3aece0ccc958b6e9c1f372ec796c5e1ea191723d5622af8e58b8f.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1736874000000&endTime=1737478799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/f77dc4b8405ead8a588d376af4eb289ef5c16e6579da4491238ceda4dd0114db.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1737478800000&endTime=1738083599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/56cd2fe7201a5b60c5884dea48acfd6d6770ed57f8ac45dc46a739e00c421460.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1738083600000&endTime=1738688399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/7f061349d96724abed9c658b18d594137d4a1dd92799427b0ae0cba6a6a37868.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1738688400000&endTime=1739293199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2f694a71855af0fbc692cf8ddb010633a4f008ef944fce67610099cc0749e459.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1739293200000&endTime=1739897999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/17f5ad22be9efc78e25f355fc022cb85ce107eff1a69038fc6f9929db06539ca.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1739898000000&endTime=1740502799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d6a77de9b0ef75a053b16c3225c417c7ef0d5fb67f593bb68e168e672352fe64.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1740502800000&endTime=1741107599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b66a9c01af60c0c6c99be687eac9585ed920252dbb28b6a3705e90079c83a565.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1741107600000&endTime=1741712399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2d494c798b38f7cd903f5496ee4e92ebfb1f18f2784b6a240e660a626e6c6529.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1741712400000&endTime=1742317199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e54a1ad42a575ea7f9f1fca8f700a310e448edf82f1b087af2a496cff4e19a9f.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1742317200000&endTime=1742921999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/4d6127395a710f5e3a05d31e3a50cd65dc91c5bb8c96b0ff6ccbbab7c700b656.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1742922000000&endTime=1743526799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/edbc49f8c57081571f47d3a0f211cd34586b382cad78814fe805bd9a5ec57e94.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1743526800000&endTime=1744131599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/4d485bfaeeaf219c3a3b3eac04947a78a4924b39fa7b376751f08c6cad1d5a34.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1744131600000&endTime=1744736399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/9069139f99c31179208e08d7aa5018c3c1345e76add33a6c195d399f41281b76.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1744736400000&endTime=1745341199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/fd85c5a1d1d04e59d45fdf90852159b11e914c1bbed80c26f83a8d29451261cc.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1745341200000&endTime=1745945999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/c9252ec0c35726ca5597e7eaeec9d8bc509ebe31c3e892b8d6de1004dda6b3f2.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1745946000000&endTime=1746550799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/114a448e86d25505be72eed5e3c027107e135a3ffd80f581f9c95959a721d8ba.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1746550800000&endTime=1747155599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3fc7040a0414f58a6f1f474e04b2c72c425c2f840e537527c4716884059c9bab.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1747155600000&endTime=1747760399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8946847bce24ea91491e8cbbadff6cce05fc27636cca767f9f5391786199199f.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1747760400000&endTime=1748365199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0ed0503e2c2b1d382402e462dfa1260f45c5e080f1675d96f8f5288b2d538e4c.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1748365200000&endTime=1748969999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a122bc74f4b0c9d74847003ac2a81de38d9e86ebd3fe42015afd520de9d78a9e.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1748970000000&endTime=1749574799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/75ad9beafb789d6ecde370dd52546e08a2ea1a9b4d53f62b15393b7c065b0a4b.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1749574800000&endTime=1750179599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6df5c9ad27a7840d2d499ea924d673aaad64a3787b11138662afa6cb170a3ddf.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1750179600000&endTime=1750784399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/7102d2fed1fca91c20ab75ad1cc3169621f64172942db916a70ad954e20579ff.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1750784400000&endTime=1751389199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ef8f9582e224e86ab7be33064c0cf049727964a471fb67a621e90b19723602d6.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1751389200000&endTime=1751993999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8e2f029ebe1660231a93d35116f45a8641951300e88fc044a5c813ed091cbeda.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1751994000000&endTime=1752598799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/1d6e869f1a227d77db07941576d7ccf3b83bd0605933aabf91218893abd11c62.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1752598800000&endTime=1753203599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/602011a2cf6572d3a540e330cb615af246409f76fd2b3a32d1102f7321986a42.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1753203600000&endTime=1753808399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/39425a3534867efb43408edd4fa97f87864498b34df09228614a16527322c5ff.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1753808400000&endTime=1754413199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3bf5e1062e75d318e58aec949a43c7f0a50f291fa9734a42ad96362f41da4fb0.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1754413200000&endTime=1755017999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/c5178789e3396592c1877a79c7449a51b226d8255c2bc9ea47cd5772d8adf685.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1755018000000&endTime=1755622799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/360f9a20ed155bed2bf467548bf413f4fadb7b79da7193491a0040a66934de42.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1755622800000&endTime=1756227599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0d57360cab6ce7d7f110f075d463a09c710902f964b953c5b1b2c4fa64c39c8b.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1756227600000&endTime=1756832399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/85b0ab474dc0f7678984abe0998865348d46730a27f890e909ede3954dfdee39.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1756832400000&endTime=1757437199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ad5349598b204acb9029bd3306656aa41cc15627447b6cfb1b6008ee4c19cd30.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1757437200000&endTime=1758041999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3311ff098ee4de021d048005d008eb15f67706ed2634c6c2a01796969edded6c.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1758042000000&endTime=1758646799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e5f20e997e7f1ce3b7542ab4ed3d932eb4197d6fe6072d93f201bf031c4a2a19.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1758646800000&endTime=1759251599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6554c686ddcf7a6217070999273a381f3b5df946878dc51417c3d9560ecc3d36.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1759251600000&endTime=1759856399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/feddd56cd01346930bbb92055a14e0db9b264f4286e9bcba160680eeb736a486.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1759856400000&endTime=1760461199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/52c95511d95c1f10803936528b67f12c02ed685a449e84fbcbdc83a99fd08e74.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1760461200000&endTime=1761065999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/862d25fe8dbd5ce8a7d45873d73371401f1f904b93ec7f7446e6bc2ae9af6584.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1761066000000&endTime=1761670799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b3d6abebe9d73c99f429e9db037279f809b46cd76818b23ea17ea05fe134f228.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1761670800000&endTime=1762275599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/02cd75b0321da6527f718241e36d00343e1d0407f8465edd6f031afc426dcb29.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1762275600000&endTime=1762880399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6dfb2612872dad04b7d4bd330ee913d33a8c66a8734c5a34bf87305da7173c44.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1762880400000&endTime=1763485199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/85e7c602cfa8ea900cf29b0259373cfc7b231ac30982f655457100b595d632cf.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1763485200000&endTime=1764089999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3cdd12979a2ef1f876bb4f5d6161ccd2952ad9322974be8bc16fc2f76e910620.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1764090000000&endTime=1764694799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3a0c16df9b22f747eb7c8ec24ceae573603baf9d4a2ba95d1557c9a33936f01a.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1764694800000&endTime=1765299599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ea1333e298307de7ca4ab99a76d452e96d3f10a177900093bdc05bde4221cb2d.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1765299600000&endTime=1765904399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/419102bbb61bb8126c5d8d76b6934a189bf97e423f1cb434da611de1a677335c.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1765904400000&endTime=1766509199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d2a048e17a4a03d0e3cef32b8be9dc897066563cd383eb2313e0b09a98a482d5.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1766509200000&endTime=1767113999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0dd35f51d0f970291232f5cf794b8b7d411b76085beec569653f37f273ff4e02.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1767114000000&endTime=1767718799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e56c586674529c73a60782bb2fdd12bc07b939823fd8c3df4b5942ffe657d768.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1767718800000&endTime=1768323599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/be096df51b75b7c559cd37619b0a614628021ea1d4d86fc0c64188ba63171086.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1768323600000&endTime=1768928399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0804f9e1f13b714eaa9aa79c6185b13870d9ae5f3daeb24f419cc5e9b70685ba.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1768928400000&endTime=1769533199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/bfc781f85b6b3da7edd3871193ae37706131c4fe43d62cb6de2df2b5ce2bf4ca.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1769533200000&endTime=1770137999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/95895c2d113f94977a22f11ccf4c2b1cf920a199a33e7d37f7a8cd52ade7c5ce.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1770138000000&endTime=1770742799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/f1d4214c9ecabf24435ae1ae27f6eed0471c791ffc2cedf2002dd287ce5cb394.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1770742800000&endTime=1771347599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ee6da1f2ee5af58b36cbd4d935bfa2709fa28e1a374458606b88e0ce1b30e3dc.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1771347600000&endTime=1771952399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/001f0c73d3678e55c49b257d6ec464126a397e81445203254dbe0cb06848cd0f.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1771952400000&endTime=1772557199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a3263c27ad2a974cf32e9b85f499fb11841fa228a2614fd76cd09b6a21835b4a.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1772557200000&endTime=1773161999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e423560f2bf82182b7b772ef5cc9a89b9542f66f0ca7cce52c88ac6749542dab.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1773162000000&endTime=1773766799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/896973dec35a6eea4696f0eeee2ae814c34fc1f271efe43a366b95e793f962b1.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1773766800000&endTime=1774371599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/1ab2357d6d4386e27342444be0b71717a49b84ce2536b17eeed812c525ff3dcd.bin",
+      "cache_hit": false,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1774371600000&endTime=1774976399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3c5fb17462b6e44f58f3f2f67c128b10a368386ac029ebe8a377fece380379db.bin",
+      "cache_hit": false,
+      "sha256": "c4beaad74f348442d6938f7726b11c23590b5a5886515f57dc7f115589e7b492"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1774976400000&endTime=1775581199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/1a347650ffb02d81ebd6213b92c799c04e1b02eb4d7c0401877ec76f362984ca.bin",
+      "cache_hit": false,
+      "sha256": "08cf955eef3804680b5e1a74ea40ff75083cb62dc31042ec0bf2f1d1f8b9a611"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1775581200000&endTime=1776185999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/991d76958cd41cb05bde1bc8ac043468136a78f4f617e4d3de9369bc16603228.bin",
+      "cache_hit": false,
+      "sha256": "2385d653191b4d6d26d5daf95c6b5db09cc7e9244832a739ce1f11715401ac50"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1776186000000&endTime=1776790799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a8483377a9adbff1beb77cf883866ed9b9cb68af67e14110d4e5e6059a1eca41.bin",
+      "cache_hit": false,
+      "sha256": "3a7bb1d5b635567217dc7b4f3118fdd61f0fdfcb5aed7f39a58d8b5737b40b71"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1776790800000&endTime=1777395599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3621b865eb1333d4b5ccffc674404f98e5fa48c93c6c971204c0cfd8f7f9c6e6.bin",
+      "cache_hit": false,
+      "sha256": "33c2782b495882d6596ab1201b467fbac5c3e926c744a5a5903e0fab71043a9d"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1777395600000&endTime=1778000399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ad103bf2e3752baf1e0258c439ddc1a09e98de5cba916db1204a9c4fc721ad2a.bin",
+      "cache_hit": false,
+      "sha256": "43de4a898c93841095c28365107c31fbe39731e944333bb08bacdda8e9da5fec"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1778000400000&endTime=1778605199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/9d56a954f81f324c6f3243b82333f231ebc7424be30a75367048d7f4a39a4886.bin",
+      "cache_hit": false,
+      "sha256": "9a698c759892685589ba7f8cf7e930be6ed962d0dd2f41105860a014a4621593"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1778605200000&endTime=1779209999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/c758f0d9e64fc8bb000f7765988319a0009fccc864e2d9c72aec8620fa8ebf9d.bin",
+      "cache_hit": false,
+      "sha256": "5e41eceb65eb874a211ae388625685b7bc3197156c6b075312e8a9fbefb238d7"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1779210000000&endTime=1779814799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a1554047468aeaf6f90ccc4fb331bdfd432a9817decd8367b0fcae751b5ddbae.bin",
+      "cache_hit": false,
+      "sha256": "0f060cbfd3326e7c89aa0433504885d6d15ee250df6d83067664c4f9c581d851"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1779814800000&endTime=1780419599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/7aefa5c0971c591007a2b5560aea1ec77188d2647b0c6f5d403c0cee7978e64b.bin",
+      "cache_hit": false,
+      "sha256": "ab688461de15ea72d94e5f096624190ade881a42e4e49da4b02918b5900dbbf6"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1780419600000&endTime=1781024399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2884e7ddfa48629f275bd64250e285994c8e915bdaa11d995deb07aad24550ec.bin",
+      "cache_hit": false,
+      "sha256": "434e3f096f21aec3629380709bb5daedea65428afad87e6b34b0c5ddbe882ebe"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1781024400000&endTime=1781629199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/db2a239c605f7b60f761996e22dcffd5e8998b31dc8c1cab13234669d09b33df.bin",
+      "cache_hit": false,
+      "sha256": "3d053a22ef80dcddd9fa6b591a53cdb96b12268c5714f9cba6b6343fd7840b19"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1781629200000&endTime=1782233999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/dbbb5b9f0d50545cf50f7fdcc83a59a6f319931f9ab6f4d2171c3d80ec89fa2b.bin",
+      "cache_hit": false,
+      "sha256": "4f087455d740a475de06006b07ea0b3e8b9f5e4536f6906bcdcbaf1b6ecaabb4"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1782234000000&endTime=1782838799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/55db0758ac4ad40f6b773f33cf88277279902abef083ce5b906627e10bc51f4e.bin",
+      "cache_hit": false,
+      "sha256": "7533d42dc10ea6bca52447906d44bbaa711211b81035e6d64c0d60554e028a74"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1782838800000&endTime=1783443599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/19659ab07e1e54af2450555dbc763926cefc1c7364d3ac192dcd58e84513dd5d.bin",
+      "cache_hit": false,
+      "sha256": "782cee6f71fa9c39fae6cf629426308c3ad5ebf68c3a1a5515e65b5ac77dc2f5"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1783443600000&endTime=1784048399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2a503a7b6556779b6e211d8a273f9f68e8088e46729585d59cec1b8eb0d4e16c.bin",
+      "cache_hit": false,
+      "sha256": "e65363644f149738e751fb7a8a62ffba363cf4fa729e7fe255caeb744a680d71"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1784048400000&endTime=1784653199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/afcc7c56208615a6d69b45ffa20d846147e99b7a5875f5ef59c806bd2704e36b.bin",
+      "cache_hit": false,
+      "sha256": "3d75faae43b6fd6d1f8b23067d6c10361c42a54e6c837679e0746930d292d4c1"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1784653200000&endTime=1785257999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/283c6ecf0d57b9f4e0480f1adda56cf078cd7f8c0b7114aa3a13552dbc347f56.bin",
+      "cache_hit": false,
+      "sha256": "233a3876afa8013f932a257ff636106e5dad3cb24a49634fec6a4297d7e09c23"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1785258000000&endTime=1785862799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/218a3fe737e15346a9a748a26914080490b963f05f586b5df374fedee37c550e.bin",
+      "cache_hit": false,
+      "sha256": "c9e91cf2fd1da668d86c9cf80c9277f125b9c2372aee4ca3da1718c2c89d1acf"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1785862800000&endTime=1786467599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/7725c57f74a6815c093516a7b6a9e534b663b23d91a3cb2cf08ae5116e45109b.bin",
+      "cache_hit": false,
+      "sha256": "65882cb243ccfd70c1997dc7f8e36bd4722e6150cbe519b1c877498bbfebb970"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1786467600000&endTime=1787072399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0f9610d0ec5fb6269393766ca34b74ea4dfae70b0129341ceae85e4755accc3a.bin",
+      "cache_hit": false,
+      "sha256": "7371ebf9f6ac8ba53934866778c9eac2344a169e275f71ba15ab2aff4f54f8a6"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1787072400000&endTime=1787677199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/50038d0be81650cf8408deff4a317d6fd991cdfe2dac601b52704e5ac263fcc3.bin",
+      "cache_hit": false,
+      "sha256": "369b594afc405d0cf8a2df1be947533a7608c7f45daacedb8e9beb52091609a3"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1787677200000&endTime=1788281999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/992e96d5186547b71905986ce1863aff28e5718400bad5ffb483d616b718f502.bin",
+      "cache_hit": false,
+      "sha256": "0369dc4df3623e070ae0f1ff56342ec195a5a594937e4fb3730d42bb97bbeeb4"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1788282000000&endTime=1788886799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8f1f21ff270106fa51e8c978afdebb187d184f702b7d188059af81bed2d34a2a.bin",
+      "cache_hit": false,
+      "sha256": "d2afb2912eb404e86672385c04881e4730e6e49868a8635d37b5bf10704fdc87"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1788886800000&endTime=1789491599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/46f199f7fe7a73346a7aa219b3c5380ff53cb1a083fbc62b3a0bc12540247642.bin",
+      "cache_hit": false,
+      "sha256": "1bd07292345e5078e69d29994786d026841c8e6a5ac6f9d0f0cab10ea716e63a"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1789491600000&endTime=1790096399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0536549a8251a97e281e76f3b20c251565e9922966b48110aa5127d31f8428dc.bin",
+      "cache_hit": false,
+      "sha256": "32994600df3d1112cbac70393ad56136c99adaae03be3812f6c8265dcff7892f"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1790096400000&endTime=1790701199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b92719b21469960c6f1b1ee7501c0477d4d80dab2ee7ee75ab7357da0e623380.bin",
+      "cache_hit": false,
+      "sha256": "32d1c681ea38b1cae7add43b39f3261ce24de8bbd8b989cd5dd8cfbb0f951008"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1790701200000&endTime=1791305999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e75318b75bc497ff31c6a6a255d04f85eba0df29a904dbe205f57dbc65a0e364.bin",
+      "cache_hit": false,
+      "sha256": "e4542ea018a096e986a0f3691aed09d74977cd7194a717c5df906ed656395442"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1791306000000&endTime=1791910799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/7042b6d641b2ed4c735d08cfdddb7b2d479b2468d50a12a4d5b8718916e26e88.bin",
+      "cache_hit": false,
+      "sha256": "5097b9096f9f70188f10d802389204129f8cf9f6d97f5c0922f369b985b95cb1"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1791910800000&endTime=1792515599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/600a1f37e5225865ea9ca100f1b64a50513affe6aa7691dbf83aa96b307959c0.bin",
+      "cache_hit": false,
+      "sha256": "9bb2ab040389309ccc32cb5db9b5342289272a4afae0fc254675df5fd4258d4b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1792515600000&endTime=1793120399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d3845db0dc72d2f847152b7ffbe2b658840736f529a0bef9887741ea257ff6e2.bin",
+      "cache_hit": false,
+      "sha256": "bc863ab6518f75da37b075a8a66afd3f0743b3442e32bbeb9c46d98be874fa10"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1793120400000&endTime=1793725199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8ef539c27c23414f4612e236cdb1dc04103dca9b893c6c2ec8b21d0167a894e0.bin",
+      "cache_hit": false,
+      "sha256": "449a071c64728746cd74c07992484559655e8e36344b8815742bacfadb5935fc"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=XAUTUSDT&interval=15m&startTime=1793725200000&endTime=1794009599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/412739fbbd13061146cf1070c9b95ac15605b342ba27136f45c49d198c44ac8e.bin",
+      "cache_hit": false,
+      "sha256": "13cf76decff6c5d659a1ddf6d641afcf1b6a71bff18fc0126380aea46fc05da7"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1735664400000&endTime=1736269199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/143d51ccefd40576d3b00cc086a3cec26470eb61bcb7f66fc207966b64295223.bin",
+      "cache_hit": false,
+      "sha256": "afa1c9f57b7a2de08108eb65f9b5da903d791921e8c3e48ed25cc9055a872f88"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1736269200000&endTime=1736873999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d9f578bb7a09c6df485197d5cb27c4b5d9c775db35dd989f9e2f8540231e592e.bin",
+      "cache_hit": false,
+      "sha256": "e741dae9ec86d236f1f14ed21eb1869f1e048156446fef521fd472f3544b5fe4"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1736874000000&endTime=1737478799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a1bb7606e8e82a34c230a6ac8f56140334ae97b26ad888f162701d870a32585f.bin",
+      "cache_hit": false,
+      "sha256": "0c1b16be3da8ddb47495a5ecf5c96ee9210e87d4d18bff927c41b1cc999e607b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1737478800000&endTime=1738083599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/04671c9d0a3930ff5219d7f6bbc161d8ddc404e96c4c0e387f2a90f4806c9ee9.bin",
+      "cache_hit": false,
+      "sha256": "2f33fde1db3439aa482527545631bdc362db8db70c06fd4e05ec16323a7be646"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1738083600000&endTime=1738688399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/5e66adc8a634f82b36a6405fbfb688df311e31b853bf75488c9c27258f7b24b0.bin",
+      "cache_hit": false,
+      "sha256": "b7f37dd60d6d5a419cdc2838c5a28232f4a8b597f005890a8856e7d167ac4a52"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1738688400000&endTime=1739293199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/fc348e11f974926192ba9cac5448f37c2e4aa21fd74b7c351802f57af0bd981f.bin",
+      "cache_hit": false,
+      "sha256": "13f17ecac5330db8ce2270f1b93ba0ed3a3b85209e75277b48b933b82d81b62b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1739293200000&endTime=1739897999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6fd85ea9f05c786cc7782a2aad906a843a6d095269ce68cbc87445ed6e35806a.bin",
+      "cache_hit": false,
+      "sha256": "99cc4864b31e8a2ae95adc0076349bc70253e3ef209d4c4a934297a6fa76202b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1739898000000&endTime=1740502799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/05383d7665baa863cfa5e142e32b92349762b57fae3cd0ab00cf7dcc64895c1e.bin",
+      "cache_hit": false,
+      "sha256": "96102dc83e4beb68acb74583c99a9e1c88860d1c63c70461182aa048b8d16cba"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1740502800000&endTime=1741107599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/5aaa932f76798143328ef2d0a98b76e95ba19428f2ffe9e228602dfb862a2628.bin",
+      "cache_hit": false,
+      "sha256": "1bb46f923e5ac51b0b95727adc5fa0ff1f768a23a86dbdc9580e9ec1e0d1df9b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1741107600000&endTime=1741712399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a7e6d910ab4e47bbed8bafb2ef2e7135da947b2b42ee6eb8bb60b7ed6fa74b61.bin",
+      "cache_hit": false,
+      "sha256": "dea1467a8da5acf2379ffa4486ae3fb310020c58a40736465edccf7e0d3b0dbf"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1741712400000&endTime=1742317199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3ec0e253d10b939ac00a9188dc21ad0e17b0ca4e2dfbcf397e47e347578efd48.bin",
+      "cache_hit": false,
+      "sha256": "3a8e97db3c5ba18658bf0ae210090015ec72a0e3cfa0a7ab198e8efccc1c89b5"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1742317200000&endTime=1742921999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e809d466b70a90b09a5603c556a60da31d821d1d13747760f6282f6b68876c74.bin",
+      "cache_hit": false,
+      "sha256": "a064dd1e84fcaa146e3ab81fb40726794a980ca79a333a110827158985e18804"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1742922000000&endTime=1743526799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/1a39df5c882c12e5b0ffd60db64d149cb2911bc391fac012b8c6249f4a68c969.bin",
+      "cache_hit": false,
+      "sha256": "a60e77c51f782c8243862d5c02d6a4f58a4ec605bacb4c3c8e4d0cc41d11e41a"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1743526800000&endTime=1744131599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/943764a0ae412e40a4c069d277a0af96d7be3fed118329e509ce45a568e23de2.bin",
+      "cache_hit": false,
+      "sha256": "b4ed5ea17e251495b29d862da7f7f76accd662039580426345b221c6ce7481f0"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1744131600000&endTime=1744736399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d1d76977ee393558699593f9f7c385ca770c018588e3368b170b9ba1327121ee.bin",
+      "cache_hit": false,
+      "sha256": "a8b1b6ff2a3fadbdf83b505b6bc8035a386c229e9cef5113d65a832f3b2b76f1"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1744736400000&endTime=1745341199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/61096aea655f315801affb58caac12e698af44587cc568ec297bf52114b9f39b.bin",
+      "cache_hit": false,
+      "sha256": "ef9a7b7229052751460492c5087a3527689583a6fb59484e8e15cfcb342e1f64"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1745341200000&endTime=1745945999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b249eb939637970c34d086481091212bffb448d52d908ade4542529dedd94f4d.bin",
+      "cache_hit": false,
+      "sha256": "3e0391b1650d3fb4ee884d53caeffc8d3c0039d1d92a61f6a0040a898fe5f4a8"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1745946000000&endTime=1746550799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/67b5f26d49e7f91120de72950f278b8bf15e9447a323bc0ade255a161206e6cf.bin",
+      "cache_hit": false,
+      "sha256": "67e8aef4547ba45c5d8ad1d75c6f337d7e773c8373e3f21ed61b5f508cb3ea17"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1746550800000&endTime=1747155599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/007653813e122faaa3bbb016caaf5b869e2cc2c4049f177abc8b9025e57255ab.bin",
+      "cache_hit": false,
+      "sha256": "64674edbb52ed72e13843bb85dff4ba997678b66d1876d13d694f16a773340c5"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1747155600000&endTime=1747760399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/02c9b83a6857d6fa69eb4f6ab1d4679df68bfa5a234b4a6e3b45f8e52d83c6ab.bin",
+      "cache_hit": false,
+      "sha256": "d15c8f0b3c40f18239319c9832ea98ccc24d4a48a195540b8a746d44a8c14d90"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1747760400000&endTime=1748365199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/56bbdd5b5fcb78b1e1f6d82379f20ded8d3edf975642af9140338202be15400e.bin",
+      "cache_hit": false,
+      "sha256": "3d732c16c8d5806787cf34a81f3e199482499912adc89a5f9b0801df2ba1a194"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1748365200000&endTime=1748969999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/825b46fe9854ecf3ca5cd1de433be308600bdf8b22db0b5c2996c0e45e1f437f.bin",
+      "cache_hit": false,
+      "sha256": "60af62182345ab1cd6dbe88967de14f78f5bbc82322c310f176de52a6aa9210d"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1748970000000&endTime=1749574799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/288f7d3b7ca37b6c68b40bd8485e0bb6fda69fd6705e4c0707506c80fa6e1c87.bin",
+      "cache_hit": false,
+      "sha256": "12fb1854b8a9d24a3200cb4aab75813089f38580cadb929f7c9e80f3485faef5"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1749574800000&endTime=1750179599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b652f6a87565594248d0b4745f861235f047c1cafc025e8d31cc739e77fb1fd5.bin",
+      "cache_hit": false,
+      "sha256": "12999fefed2089092e6a023acbe78dae68907c765849426fe10b6a5ecb812ea8"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1750179600000&endTime=1750784399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ca178e2c81e91bf2abda5cc8b8e7306524b45a8ca8e0212730ad2eee6c66ad73.bin",
+      "cache_hit": false,
+      "sha256": "0d701f4a632d9251a9c331f4df8b4f04617433c20170eb03011c3766bcb1f412"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1750784400000&endTime=1751389199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/fda61e5e4b5e24248ac52c0f68e77e6bf3b014c7610dff2fef2cc26a7a4b4857.bin",
+      "cache_hit": false,
+      "sha256": "0539936219cd3b81e3ee536be804c7044b6c82d965495e1058b7bb30a6f0dcf4"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1751389200000&endTime=1751993999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/12fd353fcd4102afaf3bca0646ac3ee0fd2823799921edf56c7f6c5c30e76416.bin",
+      "cache_hit": false,
+      "sha256": "1e188b3f1b0f74883fd0a6938dac8a73b3d1502a65b4f9c4419b2c3a0a922750"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1751994000000&endTime=1752598799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a0a8f7f168f55d8fe314267856efdb13386d35d9c50c17a8ebddfb72dae969af.bin",
+      "cache_hit": false,
+      "sha256": "7e0aea337490ae4dc69249426ede940c3c35b42e70445471a288885746af1519"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1752598800000&endTime=1753203599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/44c7da741e32627e43ce21ce84b0c6f9a46ec094cfe04effc480dcdd39937ac6.bin",
+      "cache_hit": false,
+      "sha256": "792fe00590520cbff6b3bb5a74ed8c564743094f913ccc3ae84a148ee23631f3"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1753203600000&endTime=1753808399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d1bf1dde53e82ff5c8d4de6c21444e93248d3ecf093ce082d0e88ef4f551177c.bin",
+      "cache_hit": false,
+      "sha256": "a242f22d251e564a471b296c29cfa8930c833f488ff93392442d4f7db10323e6"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1753808400000&endTime=1754413199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/eec901ad602e5b427b732c472676a92c082fcfc00a150bb86ad927d4095e4d72.bin",
+      "cache_hit": false,
+      "sha256": "8ab01336297ff3148bc5da037268672705d415091d4b1aa51a223d3dee1eaa6b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1754413200000&endTime=1755017999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/caaf0237c937554582de4535edafa25ef6a9d1fd2d9918552d578ffb0e43275b.bin",
+      "cache_hit": false,
+      "sha256": "17a9ce5eb7286ca44c21316ab50af78514094ab1a8a4aa02ace940569c14cc94"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1755018000000&endTime=1755622799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0270bf06757f7c5ae8edad369b41e42370d7bb4a4e791f97d77f9a40029f017c.bin",
+      "cache_hit": false,
+      "sha256": "e0c8d29842a4d4d31dbea95b78a9a6cfd433076cb437990f219ef750d5ad41ef"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1755622800000&endTime=1756227599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d39a7db01f1ef61620832b1f8234a61e701334ad58a1ea31fbb5a6f0c8c70aad.bin",
+      "cache_hit": false,
+      "sha256": "26f714c09e29929a935b8a424428bb12aec1c139b186c3aae3a6cee0cf92f213"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1756227600000&endTime=1756832399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ad7bdedb0347482dc37a95ce0d1b6b54af66f611950ab521056e7294c469db40.bin",
+      "cache_hit": false,
+      "sha256": "8807c42c40aa1d2dcad360db578da1bfa79791e2f827bde54bac3c3076a02a4e"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1756832400000&endTime=1757437199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/bd472648d575c78d2b9bcc1a64e0b24ab08a2df397ae74af05e0bb82d0a19726.bin",
+      "cache_hit": false,
+      "sha256": "6d367a62d233169a3391d4211d19dea78a5d68128a8f650756a6acf56abb517e"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1757437200000&endTime=1758041999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0cbc4cabea2024e82cc1fbcf10e2a300b40a7f59b73e55fd53046d0e47ac8118.bin",
+      "cache_hit": false,
+      "sha256": "b5cda92d7fd506cd880c9c6128cf0723f79aef6ab060e090ed9be78f54473bdf"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1758042000000&endTime=1758646799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/fabb35237d7258ce931f40919125771657ec7bdbdf3b19c39793cbf159b80216.bin",
+      "cache_hit": false,
+      "sha256": "70b5023885846654a15ee34e99061bb1d70e12181fb3d4294950469f63a7a404"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1758646800000&endTime=1759251599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/bf872ed84342c7e6b9ea09cb912eb08617a2115f44320271abbe03ba62110d6b.bin",
+      "cache_hit": false,
+      "sha256": "542247c4f77a66e5c488f7f764ec121368c8cf2775fbdb4aa19b3a0b0addae9d"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1759251600000&endTime=1759856399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/52fe83dc7224ecbe4b95bc7edad19408dbe987cff534faea3deb0aac2480a880.bin",
+      "cache_hit": false,
+      "sha256": "cb0acc8762ca9a738bba9f9d7c0fd4cc44629e78fe911fa1d49655e3f4aa6aca"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1759856400000&endTime=1760461199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6f50d27bfb0e07f8bac5c9a07b11b9344271766f0767f44f9db45218b98dd723.bin",
+      "cache_hit": false,
+      "sha256": "0f3657d9edfd8e906dddc449370acca2021bd2e4085b484d0a67bc1a8a82a989"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1760461200000&endTime=1761065999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2a3ee160eb564dcd0088e7c1afcae239ace8c52faf1eb6a222a6427df87c6798.bin",
+      "cache_hit": false,
+      "sha256": "126392b9eda1e0751352001fddef3099d228e9fb8a14b1d6de1c8ba2e084daa1"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1761066000000&endTime=1761670799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2924a5a1a7dba28f4e9e92c3616c93040ce3f2a81dd836e15b71598fd7ab341c.bin",
+      "cache_hit": false,
+      "sha256": "fdbe4d8f65f934b1a88a9d62e4beaad711d43e783f62e6148290fae9b5d34718"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1761670800000&endTime=1762275599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8a2e382f969f119c8683113e5365a4a0cbe2cb1006044021086ebfaa09ecc59c.bin",
+      "cache_hit": false,
+      "sha256": "194877401f1aaa14e0e9f93deaace2c3807e5e7b64c5af86b06b5559049fc6c7"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1762275600000&endTime=1762880399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8efc5b0aab693082a2627a01f0ee35fbef6db33079837a4828381ef020f30943.bin",
+      "cache_hit": false,
+      "sha256": "102b780c2fe6c6885036dd413c09cfd61a30e03ae422fc59e3ff764a26cd1fc1"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1762880400000&endTime=1763485199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2b5c55648b6b4e701d3f9aec968009f2b13badec0304308a9508b30148bfdb57.bin",
+      "cache_hit": false,
+      "sha256": "6420669fb865bbca44e315b0433a29a1667795de9bee8c7af36590afcb674181"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1763485200000&endTime=1764089999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/9d64257f7d6a77fee31b42aec6f1a792da8ae7e64e4a20e8a8764f931d59f68d.bin",
+      "cache_hit": false,
+      "sha256": "dba652743f0b446a92a53e2bdc807e2fa27444d057b71aab46b16b0e6c0cd837"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1764090000000&endTime=1764694799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8490cc3b4df50a98ebb2b494c98ebcb1bc930b934d986737610ee01e9f44c00d.bin",
+      "cache_hit": false,
+      "sha256": "f06c4bd8f7c866bb75a6a0f0c65ed16de04fd9cd11c46defe8c083939fa1b0e7"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1764694800000&endTime=1765299599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/4f31fcc125068d97a4682057a7739b651ecedfa55b9a49458b328aa1941b1fee.bin",
+      "cache_hit": false,
+      "sha256": "e6a3d22b65def17f768b09b1e9eff1d992b1eac68d68004c1f88656dfb5e710a"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1765299600000&endTime=1765904399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d5547a5a14fd62633a9a0ab98c3393aa294b7c6be4afa56a304880a20b35041d.bin",
+      "cache_hit": false,
+      "sha256": "e50df915ce63a2adc725d338bb5824585daa9a4c23024c76dad0836d2bfce8cf"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1765904400000&endTime=1766509199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/cb8ebf11fa2cad63eb0449054b9ed8c938166cc9c5212b9e17eb640b4c4e177b.bin",
+      "cache_hit": false,
+      "sha256": "35db2913f2f3ce2b6f9304cf5384ec04eec5164e7dd2fc01347a03f866a32a41"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1766509200000&endTime=1767113999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/719f02cc034ab63b5b5c79ad7bbc16e25ceb6d34d94cc0399fa418d78ab45368.bin",
+      "cache_hit": false,
+      "sha256": "e4722a75111a19336cc8a1114097f5324f63a9ac28319566bdbaf7cbc9a7387d"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1767114000000&endTime=1767718799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/576338fd112650178ebb675ae04fadac2dcb69cb1ac2f135853aa3bcb83def1f.bin",
+      "cache_hit": false,
+      "sha256": "c054fe8a2b084dbf48d0b49b11a60a07c5d763cf4aaebd5a4d9fd83dd9ee8be3"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1767718800000&endTime=1768323599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ee6a09a56f0144141190ca84c1baddf5ce04a9e86cb5ffccbe171836c62278ac.bin",
+      "cache_hit": false,
+      "sha256": "3df244f9be07cc12ea37faeb2664a061b415c451faf4c515824e77188aecd1f2"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1768323600000&endTime=1768928399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d43b4e5505751533748d12163e09ad1663e2df9dc1044bef93d075e5eebdd303.bin",
+      "cache_hit": false,
+      "sha256": "7e19e0a1c5f563b6af4f2fa60a74c38ad6fb0623054880c362e9e6c0b94324c0"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1768928400000&endTime=1769533199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/11df691783b24a504277d9164af30d78135107189e691d39089b479de9790182.bin",
+      "cache_hit": false,
+      "sha256": "c3932e59024e25ccbc31c95f8596d5ca981d3e434c02555fd49fefec832b658e"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1769533200000&endTime=1770137999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/11139d6b78a69f81481484e7ef9092c6ea2f12113c6a6f80d2caf2fe2f6c7a01.bin",
+      "cache_hit": false,
+      "sha256": "e4149a7b01ea21d17550b17c4d4e21b46743af613e80de311bc8eb6b0c4f9fd9"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1770138000000&endTime=1770742799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/93ff628228e78536c2fbdbbf92d42cceac6c86e7bc874806755954b52157d216.bin",
+      "cache_hit": false,
+      "sha256": "bec474862286bd24890d286b2f71e5ec78c0dd56240a134713ee18e9a3c5a814"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1770742800000&endTime=1771347599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/f00f73fda31a881933ff77a7d7adb79498410e6ef4dcdcff00abd37836ad5d41.bin",
+      "cache_hit": false,
+      "sha256": "c94a0ddb455f50fc79196cea579ebf87e04044b3c05c90dfb91f9a14697cbf05"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1771347600000&endTime=1771952399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/4b6813ce6d923746a270dc81c1956f7fe25b1962e0efe486b0a158da66e71b4c.bin",
+      "cache_hit": false,
+      "sha256": "db15f7901ae4d4b45b482a5be71a13918dec4445705522de3e26b3d6404e9663"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1771952400000&endTime=1772557199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8d7fd1e39911cbc3528eba813270fd7ec2c7b0290532fce707b50a584fe0117d.bin",
+      "cache_hit": false,
+      "sha256": "041a8709d7a47c04942c07e99b779a5447ba0a6d6b5f195e1c4790b66b271a14"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1772557200000&endTime=1773161999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/32edbcf449992c85ff2bdaaec02ace75aa7c0baf20fc28a604a2f372d66ddae8.bin",
+      "cache_hit": false,
+      "sha256": "c5850351b54bc72a5c840a3f2606c97cb60d9afc2b7e40f999308256bdfa254c"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1773162000000&endTime=1773766799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ebcf9a446e0d62f5f8d5196af8d6583f4a4eb9210cf8d4b47e5be01f30871df4.bin",
+      "cache_hit": false,
+      "sha256": "340e637404b34f319a4691751a71877a812f0ee4d6081ad087ae9146e30fffdc"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1773766800000&endTime=1774371599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/70412bd522806d8973797ecc3627fe54f38e35c4266264c39218a93e1a1fc72e.bin",
+      "cache_hit": false,
+      "sha256": "13281f31b5d8a14e7848a81f5aefb00ee3d5b3d1c7f2b5843b55042d6dd35524"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1774371600000&endTime=1774976399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/5b43aaf80dde930bbbc892d1799f8799468f50da20d50c6ea59ce99bca423873.bin",
+      "cache_hit": false,
+      "sha256": "2dfb8e417335985c0078afb556836697eeacaf6db40506dafff6001545adf2ef"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1774976400000&endTime=1775581199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/63a1d94e4aa6cc9d0c574aad373c90be201959684a8ffefececd808874ff8c2f.bin",
+      "cache_hit": false,
+      "sha256": "57d01447ea29796dbaaf5d4e5f648e8c7f7f54d2f7fa6db0311a2e1b91d9b1f7"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1775581200000&endTime=1776185999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/906967b94f221eb268ced7a18c2f3f2202ec2006e67c88cb9e12fec93588fdec.bin",
+      "cache_hit": false,
+      "sha256": "a4c07c90dc8f0e39f63a4fe5d66728ae7fa52d63b1b33567c696b4fc7db568bd"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1776186000000&endTime=1776790799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/c5e47295ea135dcaf802c39d50c0d724e4a02034814e23eec92b52308bb5406a.bin",
+      "cache_hit": false,
+      "sha256": "b8f27c6203ae8139c07ff7735dbb83dc3c7a5361494e465a6817526e2b2c0ddc"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1776790800000&endTime=1777395599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0763e1245c6df44fe44bc84b5b86610f0158d383af729118a53e14f760e76061.bin",
+      "cache_hit": false,
+      "sha256": "a4ae3d3ebe2d5361a3ca6239de6e8472c7e1214b9a9738286d6ba7235c6cb1ee"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1777395600000&endTime=1778000399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8e49d9ae19584e5c925edce4f97a046455ffaafac8d937dd377c31cbf49dbe8c.bin",
+      "cache_hit": false,
+      "sha256": "e74d6a6a7443bceb907bc4c79b02f79155114440103a855ad8f0caa9d6579044"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1778000400000&endTime=1778605199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6c0a2f124c4903fff7e0ffbac73b0e104baa762c0809d1b33a7cdb0590e9ca1f.bin",
+      "cache_hit": false,
+      "sha256": "06ebfcea6c709cf1ab30d04e8812fe73fb8f1d2b7749e6809ffd8d522724f0f8"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1778605200000&endTime=1779209999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/ab7556d72404e061195e943b99d086af0b418b99be86ba219b901b25a1fee5d4.bin",
+      "cache_hit": false,
+      "sha256": "b5c8e49ef57c37d3c0a335012639231085f778643ab1944af40b641d1491698b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1779210000000&endTime=1779814799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/4f2ef03a9760971803fb02e80811edd4784cad4e2790cb60939b0ac542b1cd30.bin",
+      "cache_hit": false,
+      "sha256": "51691d1d9cb2af3729eef86891841cc743c6088c060cb0463f6ef0eb82fbd735"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1779814800000&endTime=1780419599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b089f7c39dc702922611977d0fd90e00f891042f764b9966951e5e534c3b780f.bin",
+      "cache_hit": false,
+      "sha256": "68976530cd9da0ce57cb15b2a848048d8f714598b4383704f2f1966f8e171064"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1780419600000&endTime=1781024399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0b2c82ea5147a87d1e0342a04c4671f574f5ab5624be5470cf59b7c81745bb98.bin",
+      "cache_hit": false,
+      "sha256": "11f0ea8ad8b9c4e2170dc3c9cf0aa911ae69a37e516f88e1a0f76dc2bcbaffc8"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1781024400000&endTime=1781629199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/36a517c76f2bc58ac5761b05b27105aae3a5e59e676fdbfc0ca85bbb339d54f1.bin",
+      "cache_hit": false,
+      "sha256": "b6f2c5176fce2230a7eeffb28c259138827b38fdb9e29a3417afa073e4406bb2"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1781629200000&endTime=1782233999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/12aab82c2e0c117b59c1d1aae49140d241d20cf656d31982ee0fc904df867f14.bin",
+      "cache_hit": false,
+      "sha256": "63d8d77b4c8434260e359fdaa23067d1ad79b927a954abf3b3a9cf35ec652276"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1782234000000&endTime=1782838799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/6bb228c93502747979273e34e2b76e2f5f0b8f389860b737c932f21ee0110d09.bin",
+      "cache_hit": false,
+      "sha256": "0a1b03a5fc8c94f035182fb77029e4c23e66eef1eaf6505d30da1b49aa636754"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1782838800000&endTime=1783443599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0ed73cd41e14403ce6aa8dd514c08ac6312867c96aab726696f7cc4fa1af4cd9.bin",
+      "cache_hit": false,
+      "sha256": "4118a8d4015b91d1018e2d9ae3d9ad0bd174011c42a141718ae304e267c76af9"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1783443600000&endTime=1784048399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d47377d23e3fbe06d4dacfe8b30498c5ff28f1f55fd2bad47472fe8ca7494ff6.bin",
+      "cache_hit": false,
+      "sha256": "66c58112caa369a04fbd24fe71e66db7265b9406adf7866a650dd794de23d4a5"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1784048400000&endTime=1784653199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/c7652b5d397e9b389685bdc23d8c845aad3d12e3099a2fe77e31de59f2cda287.bin",
+      "cache_hit": false,
+      "sha256": "c84099e4be891f87c56d50963530000a57dd24ab3b032afa864538535af9bfca"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1784653200000&endTime=1785257999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/3219422fd211ffb7ff32d0d848b500de2e0bf2f1d924ac0c56d478aa286777d6.bin",
+      "cache_hit": false,
+      "sha256": "3be8ee877cb86e3b328e792947f478aca73a4029e3572018e62f06d695ac7fa0"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1785258000000&endTime=1785862799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/60276d670799cd6807b0ac5d937c2b07026b8ad84efc64d0b91bec326f807eaa.bin",
+      "cache_hit": false,
+      "sha256": "8aaa9cff513dd2e01cd3de1b77fcd64475566d0c1433f9327883ca7d0526dfcf"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1785862800000&endTime=1786467599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d97192f2badb1ae1eb2ffef75061dbff315baab31620d309a8fa8e54d42973f5.bin",
+      "cache_hit": false,
+      "sha256": "1557545125e643bc956e8abf33cbe663788ba382c41ed1eaf34080ed7498c627"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1786467600000&endTime=1787072399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/341cb84726a9c3e2502ce74315d6983b81353f6581e27fdf3c55efd082a96735.bin",
+      "cache_hit": false,
+      "sha256": "378990bf8a2b0ebc429a079c75bc59b6b2cdd2fcbbc3505dfedf51813dc0c7ff"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1787072400000&endTime=1787677199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/e9a11507921ff647e9c5660f51e90e77146a8214f04ed76885dd2c1c772aba48.bin",
+      "cache_hit": false,
+      "sha256": "402536e0fa76e59eb6588cfe3353f06ac2ca39a8f416d72dbd71d5ed86ea9494"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1787677200000&endTime=1788281999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/90d935fd4a8403073a7c3812897fc5a3c48f516e8bcdeab188a6fabd7028e2c2.bin",
+      "cache_hit": false,
+      "sha256": "6c441c373fbdfc3754a3ccce7aaf1d764368e4e437dff5c1646bffa28d47548b"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1788282000000&endTime=1788886799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/769b65d0d352f2e6c7218fb7f15f773093fc2406dfaa8c578efd3acde4dac778.bin",
+      "cache_hit": false,
+      "sha256": "5cc8b69caabef22a7257d90e942013cb62301f1a8cd1168b72c53c48862baa61"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1788886800000&endTime=1789491599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/11aa683fae1d550570f378dafd7df1d682783f7df4bdcf81ab4bd35f4828ae11.bin",
+      "cache_hit": false,
+      "sha256": "967fea9080817204a033fac907b65b8295ceae3ca0a1c45f1a01b5115e5e4c19"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1789491600000&endTime=1790096399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/672975d94d2f750c3add862933f8e26dba7539e67d60ba208ab4b7ffd9e05129.bin",
+      "cache_hit": false,
+      "sha256": "40e84a61466b22017ae610fcfdbf352846887b449148d133793cebc5a13312b9"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1790096400000&endTime=1790701199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/a511dbcfab19d35a0e423e44ab8fed12bb8c1c4db2348b784d2a0098415a4c00.bin",
+      "cache_hit": false,
+      "sha256": "368c9ffb2a7524c71382bc73f5328c74054dca9b6eee9ccd6c53029be61dabaa"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1790701200000&endTime=1791305999999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/9a2e5925dcd5c8f4bae6dde9ff9b9f3d8621d623bce87b2c219f0efc4ef3808f.bin",
+      "cache_hit": false,
+      "sha256": "0db8011209da07c82e8540ecb663f85db5e12b427e8399c2fd4e6bde69ee4020"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1791306000000&endTime=1791910799999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/b7817ffaddafdbb500f1bc0d5188cc5362422a16593a6ceba7baf95b7f76b15a.bin",
+      "cache_hit": false,
+      "sha256": "5e065910e19e02797f01b7a623f937fb811ebee28dbab67b374cbb82e0c4aba4"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1791910800000&endTime=1792515599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d8e37f2d8efbc3fdbf0af8d5c4296449b2cbe189b6b4422949c1e1cb4074becf.bin",
+      "cache_hit": false,
+      "sha256": "ee83eefe5de8a85ae9897c019b2508b750839278af19ca99cd31a48718ec0066"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1792515600000&endTime=1793120399999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/5ef34edb6aa769f1c4e4b435339d8fd75deff09ae294b01b316051f8d8d7b3c9.bin",
+      "cache_hit": false,
+      "sha256": "687ccb9d94d1015a5716b5b2b688b26106425b44492e597a77a891144f002afc"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1793120400000&endTime=1793725199999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/0120c7ecc22c051b0699fdab6e78647cea7f19c638cd3ec7d0b61c2c0b33334a.bin",
+      "cache_hit": false,
+      "sha256": "1d79858e395fe9ee41d6543c1233d0b4b2c3b9829a61c03e45f94072b9159690"
+    },
+    {
+      "url": "https://api.binance.th/api/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1793725200000&endTime=1794009599999&limit=1000",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/1967f85d1661e151680b66faa237267c7a199e3fc187786e63d79f8e341748b0.bin",
+      "cache_hit": false,
+      "sha256": "babd8be72ac7a41e1f78a5b949b18968507c6ac952238b36f90625ec865eff4c"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/65e85879cb23d5acf058b5db325182d93ad12c33199bab12b722c6b58fbad4f3.bin",
+      "cache_hit": false,
+      "sha256": "6d8b77c2cdb01249faddd0e8392d399c7321e582fa9270bc9fed240146d01297"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/9839da3f59b5301e03c1d92e9be2426db3bcdda4b50322ccc007c265a09c0fa5.bin",
+      "cache_hit": false,
+      "sha256": "1e65681d40b871511e8004ff288bd6e25aa69e3065cd8c82a29003a3d88423ad"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/c81db944c7dd6462fa21078949f65fbc2173586c410c5e99849ab6b61d0b740b.bin",
+      "cache_hit": false,
+      "sha256": "8d818ac782004e16e5c9b4c05ab2b269de213146cc9d62e01b8bffab777126f0"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/8ab49a43b38fba7beb9a0f6357634ca51699b496fcd17a8f7ef3944a7e60bafa.bin",
+      "cache_hit": false,
+      "sha256": "790f7d59887ce8fe0b66e7e4b540f521022723894d06af34b0e8597b29b11795"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/f9e2d05a7e7a7067a83f5c8262810b1678e699941d13f0183afe8fb9c7d8aadc.bin",
+      "cache_hit": false,
+      "sha256": "11274ff32dd531bb9bb5ce53d82830800f9d1c8f03d7dc002089de5e0e1bd9bf"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/484c44746a8aa5bc024ac691a4820d7c9e2bdeb55e5c9f2a7f600f3b16008514.bin",
+      "cache_hit": false,
+      "sha256": "0a3edf24b0be2a951afb803ed6efd3c76fd0f70334774293cb4f99f0dae62e33"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/2be6567626294e36ea60a59c256f4754096372b541800fe59fae0ac75939a396.bin",
+      "cache_hit": false,
+      "sha256": "3ad96626c05155cd12757958194b41c2e6120964f4c62d8694f499ac76a809a2"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d1cd65b6fb234703e36814a67bcbc365e60e4b15b8b2e253fb0442a81fab7308.bin",
+      "cache_hit": false,
+      "sha256": "71193405e68c149800182f2338ee437aabe5cd81808cc2344362395b52a3c075"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTHUS&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/691a92a705385ba1f9449df12bdb0205951552fec5d943cd0179623253ec9ea5.bin",
+      "cache_hit": false,
+      "sha256": "2f184f93c6cfaa6e5c2779a8245e74de77af247c1a2f5d3b61262eaa47d45176"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2024-12-31&coed=2026-11-07",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/feature_data/raw/http/d2fbd45369c2ec3fbdc03918d5e2b054bfe23cf205434b4a05b09c584b9dd1eb.bin",
+      "cache_hit": false,
+      "sha256": "167592023235c1f0f80328c331329ec6840058893438f6152e90226fbdb1f8f1"
+    }
+  ],
+  "pending_external": {
+    "us_gold_future": "CME/COMEX gold futures: continuous-contract roll, exchange and volume definition required",
+    "sg_gold_reference": "Singapore venue gold spot/future: venue, contract, currency and license required",
+    "silver_spot": "Silver spot: currency/weight basis and quote side required",
+    "silver_future": "Silver futures: continuous-contract roll and exchange required",
+    "set_index": "SET Thailand index: official/licensed historical export required"
+  },
+  "notes": [
+    "MTS UDF has_no_volume=1 for GLD965, GLD9999 and XAUUSD; no MTS volume is invented.",
+    "FRED daily availability = observation date + 2 UTC days (conservative assumption, not verified release time).",
+    "Yahoo 429 and SET 403 in this environment; no fabricated futures/SET/silver values."
+  ]
+}

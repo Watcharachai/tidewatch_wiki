@@ -1,0 +1,38 @@
+file,rows,columns,first,last,has_available_at,volume_null_rate
+reference_history/btcusdt_15m.csv.gz,64828,timestamp|open|high|low|close|volume|available_at,2024-12-31 17:00:00+00:00,2026-11-06 23:45:00+00:00,True,0.0
+reference_history/btcusdt_1d.csv.gz,675,timestamp|open|high|low|close|volume|available_at,2025-01-01 00:00:00+00:00,2026-11-06 00:00:00+00:00,True,0.0
+reference_history/btcusdt_30m.csv.gz,32414,timestamp|open|high|low|close|volume|available_at,2024-12-31 17:00:00+00:00,2026-11-06 23:30:00+00:00,True,0.0
+reference_history/btcusdt_60m.csv.gz,16207,timestamp|open|high|low|close|volume|available_at,2024-12-31 17:00:00+00:00,2026-11-06 23:00:00+00:00,True,0.0
+reference_history/btcusdt_7d.csv.gz,95,timestamp|open|high|low|close|volume|available_at,2025-01-06 00:00:00+00:00,2026-10-26 00:00:00+00:00,True,0.0
+reference_history/djia_1d.csv.gz,464,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/mts_xauusd_15m.csv.gz,43257,timestamp|available_at|close,2024-12-31 17:00:00+00:00,2026-11-06 20:45:00+00:00,True,
+reference_history/mts_xauusd_1d.csv.gz,478,timestamp|available_at|close,2025-01-02 00:00:00+00:00,2026-11-06 00:00:00+00:00,True,
+reference_history/mts_xauusd_30m.csv.gz,21381,timestamp|available_at|close,2024-12-31 17:00:00+00:00,2026-11-06 20:30:00+00:00,True,
+reference_history/mts_xauusd_60m.csv.gz,10440,timestamp|available_at|close,2024-12-31 17:00:00+00:00,2026-11-06 20:00:00+00:00,True,
+reference_history/mts_xauusd_7d.csv.gz,96,timestamp|close|available_at,2024-12-30 00:00:00+00:00,2026-10-26 00:00:00+00:00,True,
+reference_history/nasdaq_1d.csv.gz,464,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/sp500_1d.csv.gz,464,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/us_yield_10y_1d.csv.gz,463,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/us_yield_2y_1d.csv.gz,463,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/us_yield_30y_1d.csv.gz,463,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/us_yield_3m_1d.csv.gz,463,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/usdthb_1d.csv.gz,460,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-10-30 00:00:00+00:00,True,
+reference_history/vix_1d.csv.gz,478,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-05 00:00:00+00:00,True,
+reference_history/wti_oil_1d.csv.gz,460,timestamp|available_at|close,2024-12-31 00:00:00+00:00,2026-11-03 00:00:00+00:00,True,
+reference_history/xautusdt_15m.csv.gz,21640,timestamp|open|high|low|close|volume|available_at,2026-03-26 14:00:00+00:00,2026-11-06 23:45:00+00:00,True,0.0
+reference_history/xautusdt_1d.csv.gz,225,timestamp|open|high|low|close|volume|available_at,2026-03-27 00:00:00+00:00,2026-11-06 00:00:00+00:00,True,0.0
+reference_history/xautusdt_30m.csv.gz,10820,timestamp|open|high|low|close|volume|available_at,2026-03-26 14:00:00+00:00,2026-11-06 23:30:00+00:00,True,0.0
+reference_history/xautusdt_60m.csv.gz,5410,timestamp|open|high|low|close|volume|available_at,2026-03-26 14:00:00+00:00,2026-11-06 23:00:00+00:00,True,0.0
+reference_history/xautusdt_7d.csv.gz,31,timestamp|open|high|low|close|volume|available_at,2026-03-30 00:00:00+00:00,2026-10-26 00:00:00+00:00,True,0.0
+mts_history/bars.csv.gz,148796,timestamp|open|high|low|close|available_at|source_count|symbol|purity_pct|currency|timeframe|source,2024-12-31 17:00:00+00:00,2026-11-06 21:45:00+00:00,True,
+mts_history/native_bars.csv.gz,86050,timestamp|open|high|low|close|available_at|source_count|symbol|purity_pct|currency|timeframe|source,2024-12-31 17:00:00+00:00,2026-11-06 21:45:00+00:00,True,
+uploaded_unverified/SP500_15m.csv.gz,884,Date|Open|High|Low|Close|Volume|Change %,2026-09-15 13:30:00+00:00,2026-10-30 19:45:00+00:00,False,0.0
+uploaded_unverified/SP500_30m.csv.gz,442,Date|Open|High|Low|Close|Volume|Change %,2026-09-15 13:30:00+00:00,2026-10-30 19:30:00+00:00,False,0.0
+uploaded_unverified/SP500_Daily.csv.gz,459,Date|Open|High|Low|Close|Volume|Change %,2025-01-02,2026-10-30,False,0.0
+uploaded_unverified/SP500_Monthly.csv.gz,22,Date|Open|High|Low|Close|Volume|Change %,2025-01-01,2026-10-01,False,0.0
+uploaded_unverified/SP500_Weekly.csv.gz,96,Date|Open|High|Low|Close|Volume|Change %,2025-01-01,2026-10-28,False,0.0
+uploaded_unverified/XAUUSDT_15m.csv.gz,31168,Date|Open|High|Low|Close|Volume|Change %,2025-12-11 08:00:00+00:00,2026-10-31 23:45:00+00:00,False,0.0
+uploaded_unverified/XAUUSDT_30m.csv.gz,15584,Date|Open|High|Low|Close|Volume|Change %,2025-12-11 08:00:00+00:00,2026-10-31 23:30:00+00:00,False,0.0
+uploaded_unverified/XAUUSDT_Daily.csv.gz,325,Date|Open|High|Low|Close|Volume|Change %,2025-12-11 00:00:00+00:00,2026-10-31 00:00:00+00:00,False,0.0
+uploaded_unverified/XAUUSDT_Monthly.csv.gz,11,Date|Open|High|Low|Close|Volume|Change %,2025-12-01 00:00:00+00:00,2026-10-01 00:00:00+00:00,False,0.0
+uploaded_unverified/XAUUSDT_Weekly.csv.gz,47,Date|Open|High|Low|Close|Volume|Change %,2025-12-08 00:00:00+00:00,2026-10-26 00:00:00+00:00,False,0.0

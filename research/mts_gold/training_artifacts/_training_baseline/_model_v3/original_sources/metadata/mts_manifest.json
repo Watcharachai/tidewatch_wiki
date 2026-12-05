@@ -1,0 +1,1424 @@
+{
+  "requested_start": "2024-12-31T17:00:00+00:00",
+  "requested_end_exclusive": "2026-12-31T17:00:00+00:00",
+  "as_of": "2026-11-07T06:16:11.127745+00:00",
+  "effective_end_exclusive": "2026-11-07T06:16:11+00:00",
+  "fetched_at": "2026-11-07T06:16:12.570308+00:00",
+  "native_rows": 86050,
+  "pipeline_sha256": "32a7029df9a72f25e41a77e0b07c12078d95cf2a7f2d135950ef8fafa371a751",
+  "versions": {
+    "python": "3.12.14",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "native_csv_sha256": "61d1eae8eac337f9eb5b04e1074aa7f80da14a84fbc9941a0af957ecde3e2bf7",
+  "requests": [
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/config",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/396a8a37a7172697077ec9c3f63e8ba507efa899d509a8d63572ed25d3a50250.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:23.166421+00:00",
+      "response_sha256": "21ea31f1f5dba9951c080a5e2139c96824ace723d3de9c0a2e102c238fa16cca"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/symbols?symbol=GLD965",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7895690c30334b3adb79d1dd3b537056d1347806cf23d4d77f9245bfcaf4bfaa.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:25.684020+00:00",
+      "response_sha256": "7c7ed63751f9a3ed2707050632e6b78931732b83415181c7bc14f712628ab5f0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1735664400&to=1736269199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/a4cb58da81f9ffdee2ba59182c14fd138f75f9593c2c6e301371b360c7ec53d5.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:27.277538+00:00",
+      "response_sha256": "a7d101d32ae92b02d315bb23708d0a6f3c7e51d9055f2750bb26ff37353bd129"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1736269200&to=1736873999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/70e7bc88df0f4877671fd5e50754ad03817c4d4b5d8e515b1d1794a5ca164109.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:28.884361+00:00",
+      "response_sha256": "c422685f47b2590a8556e4f3c6456ab986adb4d194983bb80aaabc4864f19d8e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1736874000&to=1737478799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/aa6d8a3f3641ddb7b3f1a8ff1cd5e76e1ad58aac992c00dc0596a59c743f363f.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:29.904479+00:00",
+      "response_sha256": "6a248b64ce8bd94c2c8229195674c64cd4e04263decba49f9dbb0ea15712c54f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1737478800&to=1738083599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/85ded931b66ee1ad9b68cef6cd6d6078a525c2610a0f5688f7d70538301cc54e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:31.376621+00:00",
+      "response_sha256": "4a7ff69a4aad428e85f01e87e448d46db695a9ad6bb099d62831a5b9eb3e2182"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1738083600&to=1738688399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f924e6fd54cf7e5a4e3fc68573a05e0604cf787e4e8198951d243893f88456a8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:31.845369+00:00",
+      "response_sha256": "fe82d46961536b55f40358e7d2315247f6983e566684cc104dd7cf1fc96f0cd8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1738688400&to=1739293199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ae86c402466f28f103f176cdffad1c175c7b3f202a9e63f8f1c40530ae134de5.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:32.847388+00:00",
+      "response_sha256": "a609e5309fe637e860dc2d769254468895e8bd8574fefd1addea5a909093dbd0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1739293200&to=1739897999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d27d76528fe7e7e5bfd4ffa03648675d4efc2e4427f9555b412be2eb222b74ea.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:33.844018+00:00",
+      "response_sha256": "8fb54f4c231a1834dedf37366d5e454391652fbfd6620e1dfec5ec2a07dc89cb"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1739898000&to=1740502799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/16e9d19cff76985072809a924ff387289174d219a9d154fbbeabb30b6a480f3a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:35.042743+00:00",
+      "response_sha256": "2f7103cbcb4dc89bc75b63c63c6d674bb9e4fe000cd9b8b739509a4b659ad835"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1740502800&to=1741107599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/574e600b9a7e5eb4bacff5c97137bcc56982a7e4d9e0f42d41d1923434e6b988.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:35.737305+00:00",
+      "response_sha256": "d82331d5c8b39bcd70c2f643bd84b337d75ce42e3e8261ed3ebbd3caf59b5072"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1741107600&to=1741712399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/5c8aff98567a8a1d085ea5659371189f323c7c383f9feed112c8cee76dafdc9c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:36.422391+00:00",
+      "response_sha256": "b52a054521d23e13f60278a0d0c62e1fd043b1d3242411972545e8da0dd638ab"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1741712400&to=1742317199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/186fcdf4327d4fc27f62a41ddcf4ede40007124e9ad3cc4528513106e1a263e4.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:37.635504+00:00",
+      "response_sha256": "c60f7d79480f01d7c95bf373b2268ce6238a00cca89ae21fe298b6208c71f667"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1742317200&to=1742921999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/cba454423d730e606bde2960a769aa8640f181945374cc35ff75c6c763a62a4c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:38.113352+00:00",
+      "response_sha256": "2e71069d93b974335970332deb2488386a447e48580ab39539a463c3c5192d05"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1742922000&to=1743526799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/66f5ec578c8d7a05cb87040fa4948bc5e38715f1dfcbbd4dc09bcc2ad9026ace.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:38.566277+00:00",
+      "response_sha256": "702bfd7436b670c03341e76aef88e3fd8699b701d32580959967528115ca69c3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1743526800&to=1744131599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d9ec506332920c718ff66d781d65c8d4ac2fd4295ec2d7a7421ac13115767f84.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:39.257923+00:00",
+      "response_sha256": "818281a6a2b187f33471f1940a7537d6250c459a9cc1e4f03d3edc4d3dd3ea10"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1744131600&to=1744736399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/0a6709e5f4501c79c766e612085e77e068f38c4087d6281d9c4c353fff4faf05.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:39.950504+00:00",
+      "response_sha256": "dc77cba8b7825bb56a2bd5ac87b8341034383272028a60841f8096991938802a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1744736400&to=1745341199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/989317b5d21e8f842e8072042f9b8afa65eddb1ff6dce7ef709a681e7a1e1b86.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:40.412159+00:00",
+      "response_sha256": "f34ae48ba91d247adb4ace32bd3fadd2bc745ccf866d64531491a0cab0bbd02f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1745341200&to=1745945999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f538a4e34d91422a3401726927c5d9cb18e587cc151b6c65a17f606ae7782926.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:41.620175+00:00",
+      "response_sha256": "f0d335fd704e38887e35fa01e26277f234496cf472783215f3a5065ffbd31a4b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1745946000&to=1746550799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/9d2badc14eecd6c6bfa3b59929abd1ed6e0da0769fec80d140c20690d0b52ff7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:42.317724+00:00",
+      "response_sha256": "06ba1fb40e353b6269c752717b5afff788088bf3b651c9d515f23c380bb8d32e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1746550800&to=1747155599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/0d311f4b62b50966aa857472e4f5cfc1fb47166001056bcaaf4a3ffc2c32c12b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:43.619702+00:00",
+      "response_sha256": "f708d4d45ce03fd2ae1601ce5b2bf10e104158fdcda0751058ff767f6bf939ea"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1747155600&to=1747760399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/fe7abb266c9ae9015cc69b136b7d09077e2889c75ce5d8dbb5bb5c893d8523c6.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:44.333309+00:00",
+      "response_sha256": "869277e4c80e08ff00613a2d66877d4507c44ac6dad1415e688efffd979821d0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1747760400&to=1748365199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/dd5d97c34186e33c42df21699c3ecb80cde46c92ac220f488468fe0ee812baaf.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:45.187834+00:00",
+      "response_sha256": "115f3e01065b98ec4b291117f40ca755740a702fae9b63baffd04bf33e42cefc"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1748365200&to=1748969999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c739fd534a02b92a8df0f395fd3505e1f06f875ac74fb7cf289b03744500d706.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:45.893433+00:00",
+      "response_sha256": "6e0bbe62be0dbb7bec67077ce055d9bab64a18acd8fb96e95d6a38ae58cefaa5"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1748970000&to=1749574799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/e3eaf244dbe0354dbf9b60bb59cea9b1d95a1872a3df5e044656bbd684b9aae3.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:48.060349+00:00",
+      "response_sha256": "2fd1f037d790dc7ba33b3ba8cd29e0cdb88fec00fbd0596566d890433a810983"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1749574800&to=1750179599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/78153337c06c442d91f44b1f2c9c7cd4e02a1ff72fc47859a250b9e7d38b6ea8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:48.520054+00:00",
+      "response_sha256": "1fbecade76712eab066addac8dfb1af2c7d8f8037112d0def48b2321d4658b74"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1750179600&to=1750784399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/4db6dcdeaa0c7e6fedba825638b8978600e79945ea1e33f85f81a9824fe32f6b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:49.764026+00:00",
+      "response_sha256": "839e465459315ab57b42bb50883bed8ebfb9d4b14df77d2e9616435596922f19"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1750784400&to=1751389199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7fbfe53dbc42e425849e64d9a2fabda81e72d0183990b7861cbe867c7380acaf.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:50.499052+00:00",
+      "response_sha256": "4c18e0b3bda990ff95ae3cad4aa127fa49a584c3d5411ce3f7194bd7772c1102"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1751389200&to=1751993999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1397740c2750b89e9248bb7be5400646cbb9b0ed0041f4855a101ad7b4a2fe02.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:52.679197+00:00",
+      "response_sha256": "f4eb3c0a58c72bd37194cfa48f0b1382011e599272401705368210a6d59cf3e0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1751994000&to=1752598799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/a6543684a129d11f0472deb1e5e5dcea67fbf3fb880a8ec066efc2606d120ae4.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:54.090049+00:00",
+      "response_sha256": "7a5730e1e08b2a2faade0847436ada8990a5caab3d6fb641e21fbd013521dc32"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1752598800&to=1753203599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/63dcc8fc5accbdac4807bcde47acce4722e9a764a21354eb07aedc42e8e62588.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:55.421341+00:00",
+      "response_sha256": "8d51d347575ea578d11a11aff656064c232035e8e63246632772f16391802bb6"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1753203600&to=1753808399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7bc9ed4a069e5742c47b3a4af0034e4951c8dc44130a93d8ec87c7b7d74b3c1b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:56.605965+00:00",
+      "response_sha256": "3cdc859947f01efd0d1b16322ef9e9a19c090fdbb6aa710c8d8f97c61c1a6e99"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1753808400&to=1754413199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/e2f32b93d8a414202603dbb387b25669f36207a26fa44f7b7c36eb91374852bd.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:11:58.830601+00:00",
+      "response_sha256": "569523b8221398f4e3de6c2bbcaa47c0016ab6b1c110203cbbfc4e0b07f65143"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1754413200&to=1755017999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/41eb4a7a258244908b17d990a426b5d2e4101a3500dd0bd09b3394877698725d.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:00.383091+00:00",
+      "response_sha256": "3506931218cfcc1e3948ce7cba585b2ecb6b5eea63ea06678766f2b7f3c81af2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1755018000&to=1755622799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/125b244f6ce5d0628f619c3c5dcb09412aef72cd1e57b4c35422f8d0be2afc43.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:01.093530+00:00",
+      "response_sha256": "454875cf26571135d3a28a63b3ea08a42bf36c008c4e4d54d19f5892ce267350"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1755622800&to=1756227599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d37dbed5a3e5b6ee5b20e43c1462879f4b4ff2de6e2fb015fb3e4215893fc895.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:01.805015+00:00",
+      "response_sha256": "881d78c225cd106dd4934c94a9a2e7fad5464f55fd207bfd8cd7126c22af906a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1756227600&to=1756832399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/bc5afce1f84378d13d0eb9d982ec1f61e665c304d968307eb0bc0f12b955cfc6.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:02.498997+00:00",
+      "response_sha256": "87ea1259a002eadb711eb0a19ae24928e93d5c57e69ed21ddc383545503fed1a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1756832400&to=1757437199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/795e7867f531aa9ebd64d81f3ae7c55f43ebfc47337429404d1ead883a733226.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:03.184522+00:00",
+      "response_sha256": "d8d4b4052c98df8e6d321a4fced22746dfee884bbf7522ed28c4470fcd749145"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1757437200&to=1758041999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/dc44d5bdd51ea02defd107e184d36f1101f62c42a375dd9f919c0906542617c8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:04.361699+00:00",
+      "response_sha256": "5cfd8825e297272517dfa90498da57f661e8117fc457170385720a8365ad559a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1758042000&to=1758646799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/5fabe58ab9619e47df6836ea0dfd43f0607632f69c7d112ee2ac48cc417be15d.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:05.077722+00:00",
+      "response_sha256": "70f54b52e5e2424c43306a098f413bd9979366675f5106771fe3d87036749c76"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1758646800&to=1759251599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1b0d683cd3c23e787d25ecd75ee703405bda7958bc2a693cf7dd90a854d03623.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:05.766505+00:00",
+      "response_sha256": "f31365015ff429a1677ba0848c532effd39edec3a0a4be8e86e6a07c4f2c8210"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1759251600&to=1759856399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/73f3a68f6e660758e29f554eea3af7741f817cc2edbe4cb7d5b8a2b2c781d3da.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:06.219444+00:00",
+      "response_sha256": "87be6ebc09be0e5dc54f7cdf62ea54b0aef3cbb824e8b97b06a4e39baa68687c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1759856400&to=1760461199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1464a4420ed756dcde5d206215b9abec35260a143b7d6e856d502e7a1d551bc0.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:06.928764+00:00",
+      "response_sha256": "ce0bb06679e43ca22a1537e9f9a7902e280321e2af8ff246657c169fee2c8504"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1760461200&to=1761065999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1bfb8a8edb0e108445b48f6174f8c4dfed38e79e98b64a7692c369c1a31208db.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:08.160807+00:00",
+      "response_sha256": "828394108783c2872bc755462fc1a05817397e53dcf249cf0e2dfb558cbc7e64"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1761066000&to=1761670799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/47b1528b79961bf38e8666e336a1539d8c00b9c8aa13cb236fe42414139f6608.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:09.379023+00:00",
+      "response_sha256": "45480fa7b71ce851ffc79792619f1b6ba12a18a3e7fbdc5df6476384d140d202"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1761670800&to=1762275599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/b548e54121d23c4ef292a323049b89e18bdeba2a693a6a0c4f945dab8111cca9.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:11.591047+00:00",
+      "response_sha256": "876b9d1f193fe9add10233a9037a00105e10e3c4b8f24d43d63d792ed1308100"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1762275600&to=1762880399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/3b37dbb53eefc9df3d028ab9809d9e00d2888f80420bb54b99a130ee4fd0e8fa.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:12.784538+00:00",
+      "response_sha256": "c3d368d3a1bb237f4a03a191243daa8c71e2e6e44c1e5497a9ee29a8b7295ed1"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1762880400&to=1763485199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ad3cbec20a3933f62e22ba4c33b0d45dfec00695d3032cc96b68fdf495a2576a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:13.472226+00:00",
+      "response_sha256": "c83090b5d3c2667d44d672b0303a9d1993397e4c9bb85c9a8bc8d5f27d68cbe7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1763485200&to=1764089999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/151f639678d6f7483fe8064f3d3b4c6cc6174617ef0dbc20fdc95a1ea4dcdd6b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:15.008335+00:00",
+      "response_sha256": "cf6d255ffee3b4eeaea4e8e328d26ab12bcb88c1beaf7b37195a3b21b9cb1999"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1764090000&to=1764694799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/0523737a2e854cc432398e3022672c7c32597e1cdb82615d721b5b266c744b72.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:15.463690+00:00",
+      "response_sha256": "27c13abfb466c0cdd8a18a53bc16d490d30663df9abc796ed9c2ce22b984740c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1764694800&to=1765299599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c5168e0f8ac6e3ad18068c20924ed632abe7cad20f4f6c7e5310d774c2113ac2.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:15.928372+00:00",
+      "response_sha256": "1f2c067bc4e822c4707996fa73342a4e55fce19b707bc53a70ba8f179ca8b5e5"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1765299600&to=1765904399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/0d60b4866bce01879c6f567a553f262bd7b3ff21a8d38173c26c934e4b12ca46.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:16.619699+00:00",
+      "response_sha256": "6ad7bb74ee12d773f1bcb779195f225af9e6655ac3284922445f3fed3517ee24"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1765904400&to=1766509199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d0eee02400b673278633cc3b79ecb5e3b038c3aadf2f4f220fa31ba61e2f8c2a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:17.323007+00:00",
+      "response_sha256": "291cdb9aeb9495eb1ca982c8c39b3e660bc1a5206165fe157beb9211cdb5bd47"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1766509200&to=1767113999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/02f7d0f7ad2ce424e4007792e687004d011db34035d470a61d1229a0fdc90d6b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:17.777749+00:00",
+      "response_sha256": "42408b6b4977a448ac1975b7e9aab9ce50176169438765009489a2c898017225"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1767114000&to=1767718799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/bcf55d85b78d601747984260608ad663d9bcd8700597d4683e02e3b8cc93398b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:19.726534+00:00",
+      "response_sha256": "24e6b9095a1df94b62d1aaac1362d88a7f0b917edc84f7ad5ed45afff9b25140"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1767718800&to=1768323599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ad4d4b5d8c7e2cb0143f4174e1ba24ea29d0e93198a58b54a0589a3e2df936f2.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:20.420878+00:00",
+      "response_sha256": "8b42fe61974262851c0e02e9e28ebbdb39aef1af9b624d1a96a06c837bc1d73f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1768323600&to=1768928399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/86fcbf1f56fc361f766118d25af63b49478954eaeed9ba9248276de52b18bad9.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:21.119012+00:00",
+      "response_sha256": "7219d8458e3ff71b699b424db76b03afc60d07e6ee7247885c87892c32ce9271"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1768928400&to=1769533199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/620f893e2f30faf22fd483f90976c72c4e4825965527b40095441217b4fd6275.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:21.830429+00:00",
+      "response_sha256": "850eef7f7e9dba714f89ddcebd23c8f7aee53a0befc6e1cd257066102567ae24"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1769533200&to=1770137999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/384c2c84da4be878eca5a9e0eabc24479f79aae9cc5032c18b690c424efb6429.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:22.519166+00:00",
+      "response_sha256": "dfd873e6faa7676b3ef946fed7623a10d380677595cd514d1d038d0dae501ca2"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1770138000&to=1770742799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ba935e63621ecaa6776504b835f32aaf086a757fc571260e2a9de551581b0218.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:23.214587+00:00",
+      "response_sha256": "8dd7e50bcb13fa2c0ceed22bcfa43369da5767d60fe63e3731906b83733573f7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1770742800&to=1771347599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/57293d588008d5627136568717463dffa28b609bc3ce500b841c5d9bb1e3f275.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:24.434426+00:00",
+      "response_sha256": "eb10f24ba0acbfdb1a13db27db2a10dcbe2ea7842525626c4f9208899e94ab50"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1771347600&to=1771952399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/b56c36c612c3bbf8ca75e7c4276649969fa288e795d5e8f6f0c63c8942aa5d78.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:25.145271+00:00",
+      "response_sha256": "d9d85f3eba94614fb52959876e899fd237453a329b9b6fa4e1a7f5c42d04dc62"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1771952400&to=1772557199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2c9f3739b4c106a23c1a8c8cff4808319a476e7237e7291748d3e9a396d5fb48.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:25.607521+00:00",
+      "response_sha256": "8b43a8ccbcd35128dac98c7474ccf6f0cd35e2c5ab880119a9bdce03c4f0f1f8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1772557200&to=1773161999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/bc878035e5c8204cd3128bbf1f2ff464570c5e968e1e7b77e9066e99802c5b03.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:26.316540+00:00",
+      "response_sha256": "e8b55bd091623307c95836a3b654381802d8d394ea2ae74c33b0bac6b3c3b6fb"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1773162000&to=1773766799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/9604b1908ae3d188a726107c5682a9ffe3ab894a558eb19ac39ece02b0e0489a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:27.016391+00:00",
+      "response_sha256": "f1afb948d13c686140a1225685502fd1b57b1669643df593b6fe3b9b9de1bb5b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1773766800&to=1774371599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/bc47bbfd9a77bafa1da7addbe2895b28b29a813d5ccac145ed99ef02041c1068.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:29.199211+00:00",
+      "response_sha256": "c104e91697d529c1e748a83e504a2f43740fd1c0383342240eb5381e52acb03a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1774371600&to=1774976399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/e23279db56078794fddf690f4608819973ab4535242215633990666776f1b338.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:29.911579+00:00",
+      "response_sha256": "609a1ba8bd5d0363bb6efb8229de22bc8b4ba51cf3c4a268a5da8337848beffb"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1774976400&to=1775581199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/307f26e8790e4b691e8f127bbbdcf7a6a55a790cdb3e6caf398cb1a89d47c8b0.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:30.376124+00:00",
+      "response_sha256": "5ce5e6440bdb67e0ef7070932564f0a2bc8cfcab12afd55528959389f482ebd7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1775581200&to=1776185999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d8dbc74575acdf6575968b6658f1735b17971a87c8c5601d861922e0edb7e765.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:31.099647+00:00",
+      "response_sha256": "ed9d2b739a444ab2f103481d51fac5ac63de62915b14f77f28e8d1879ca041f7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1776186000&to=1776790799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/259b889c30eb7cc7efd9aeb51061e6a771d5a9da3823e4f88416df93af0becab.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:32.296627+00:00",
+      "response_sha256": "e83b17c517a267953cc1833be2a6c8888614767cdd3ebb1d5c37b9281047ee47"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1776790800&to=1777395599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f5fd357dfa5b95feed060d36b39424e15fc842a41ae3e706acf5ffcb52ec8c47.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:32.994302+00:00",
+      "response_sha256": "319e7064217c734ac74494ce2aec3eacdd32a6d64d52e9bcf6621ea88512c916"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1777395600&to=1778000399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f474a21edd8814a18aa8fa1a7e78988334a5f6b27d32e368b8c4f42ca686dfc7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:33.709275+00:00",
+      "response_sha256": "c5a0be0bd727b89b46644b3989b025f3b51db0a1269a438b2f473971dfda5345"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1778000400&to=1778605199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/6c42fedc8a401875dc24d7f3f467f36c32d5393cbdc1f00b5041105646fd460b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:34.410320+00:00",
+      "response_sha256": "3541d9a1a4854441cc04f74f9c9c94dc0b756a884308bb27a62b3fcfb2145abc"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1778605200&to=1779209999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/05e492c5c0a49e162c957d184d5ec4c4430d454df9c8060fd157393fb751a380.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:35.089377+00:00",
+      "response_sha256": "774a24335ff438b702213ebe224ed34f0417d34c379e788758f8cbb7046dd4e0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1779210000&to=1779814799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/93781061645c4bd562fc5881ec208bb948753b3eb04b32baf87be3f55688d0f1.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:36.332621+00:00",
+      "response_sha256": "d424f25dbb630821adf0225212659751a84b53eb8e91c4ab2b11b5581d1036ff"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1779814800&to=1780419599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/4ae51701f9952c07edd8a48ac9b87a44f4001d16b1b336d0708471c3881d513a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:37.534019+00:00",
+      "response_sha256": "10678caa6e61aefdda2a418cd4d7f94ca7ac135896b9f6971b40a96186a5fe4b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1780419600&to=1781024399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/27a692d89886e96d374bc1ca9221ad81a310b799a780a8ae16adad2e4e8595a7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:37.993146+00:00",
+      "response_sha256": "d8618a010dee17b6846e28c95b2a8f7c3b8f2700a931564c22689ab9daed6404"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1781024400&to=1781629199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/12cb40364e0862fd7f818450d881334d3a021eb214364a5d5f298d6ea85a2c62.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:38.445431+00:00",
+      "response_sha256": "83440cffc80d64c1e0a72be6dc7fe93b75432a4126de1defcc5f1afd5b249118"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1781629200&to=1782233999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ea43c49885408a06a30a1cf333caa61f8df5d6075b20ad5168fb0bbfb7fe67b3.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:40.698660+00:00",
+      "response_sha256": "0c6ccd4bb5ebd5be3676a153bb0eedaf1b876bf9ea76aa4f946639e88ca7d36d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1782234000&to=1782838799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7248ffc739b98468a65d4012e83a4d6f17566aae67fcfa500f7ef3a90d1ff426.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:42.568062+00:00",
+      "response_sha256": "798d5674323a819c5b8d4b1be0462afac008a9bd04b5c471082c8e91f584149d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1782838800&to=1783443599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/141f8719b1502fb660b1a06369b88def8336961ab43c384ff62e6b4541c0012c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:43.259667+00:00",
+      "response_sha256": "a60a2bbf3ee4d32d42fdc0076785e6642fd715dfe80d9c68539dabf0b6fa2923"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1783443600&to=1784048399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2691a6eaf16ad13e23672fabfb8ee2f56274c0c60ac3066ebfa56552843910af.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:45.492736+00:00",
+      "response_sha256": "99e82c345af73617fcfc308959e37219523db92b7e81b0749d9499cbf93cde35"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1784048400&to=1784653199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/9c6194b736a7ed21f9e7d190011c268f01aa0e5ae315686c90fad86e82137ddf.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:46.676838+00:00",
+      "response_sha256": "c1cfd4bd49ca03020fc7e9cf13ac00a2ad660a84812b09144c26b5d0032e38e0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1784653200&to=1785257999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/08602dba689bd9dd47ac8f5010ce39a981ddb8187b6684d708a459b9b7f309e2.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:47.385331+00:00",
+      "response_sha256": "04b746083fd33fd32e2eda7169eba0d5ae2732196fbad15b1606be8a1b1750c4"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1785258000&to=1785862799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d4acade788746d2704b6f021c191c3d1cc99c96b3da1501d5a4339f3616bff11.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:48.079499+00:00",
+      "response_sha256": "f4139dbe3d983e219a0cd4cb6b5951325a57b68b71e2b07d989fe2f735dd9562"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1785862800&to=1786467599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7e2135c7f8a4a45b431915e9b20cff27a324c16fb5a359d779052e74e8896343.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:48.769428+00:00",
+      "response_sha256": "a45e6e58aa269623d666ad1dd5b03ed88cfd53bbb3ab2b0dbebe0563b74142d4"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1786467600&to=1787072399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/77c3a1549709c4363a7b82ed6b6146a2f5bab32b450e5e79adb1c93cbb45754a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:49.491157+00:00",
+      "response_sha256": "55794b5b4358d95d575b918f82ea5ca1aa6ca0465a71ab41b615c84c447dd2ba"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1787072400&to=1787677199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2ec51df13fcbe84cb0af783d490309dda79277110590ea9c5439b622dfe03a3d.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:50.188252+00:00",
+      "response_sha256": "33336b5002318c00de68c17ce8b01862806b4967b47d653f11e44a5e800bf09d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1787677200&to=1788281999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d3184ff8654cfc8cfa854fd85154ebf23e73887794b08ed90fedb2c63698c509.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:51.547344+00:00",
+      "response_sha256": "ab44bcf70dbaa203d06b0b347266d760f9ac0593a615e7a27590d34ceef9efab"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1788282000&to=1788886799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ca52cf86ff74ac565a8a4e386fae9211c5abe3bdbdea172c236aad2b2f3916e6.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:52.240453+00:00",
+      "response_sha256": "f63cbc75f31e61bc94a9221147d36ae53aa10ceb2f2a429247f111c14d460175"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1788886800&to=1789491599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/8c511d6e898c157c3da280a6cc74ac86d86ed0ae6efaa3a975a0b2b601cc9278.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:52.931645+00:00",
+      "response_sha256": "ff520a5a4e09810f71bc35ff12c1543bcd4d3ada8d2e2997f1196a05d5d15fd9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1789491600&to=1790096399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/eacb6906f49b4c43b8aad4bf5c54166a72d080a63d705d37c76930533f07ed3b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:53.385116+00:00",
+      "response_sha256": "828b1df277160535cbf2c89a74902259eb5d6b4e7ce762581949ed1b07c4a2c1"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1790096400&to=1790701199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2e59c80bd3db66160ff518ce0985fd1c8df89a02269f853e76b675f6cb79b70a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:54.080524+00:00",
+      "response_sha256": "c36b9ec9e4d200153c11fea834044c041fda6c7de3712fcbee6301d866d83652"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1790701200&to=1791305999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/8c07432632dc34edc0f2eb9bbe4fc56f43f3fa6506dfc3a69c6b832751ed9677.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:54.766890+00:00",
+      "response_sha256": "da4b4b4c23f70223a9c59def1e18a13c91feb0270f046d8dd968e5e034a1aa0b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1791306000&to=1791910799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/cecb5616c753d692779f854a4c3d9b1e2e05bdbf1a717056d2cd4410f3281581.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:56.016480+00:00",
+      "response_sha256": "76156cad55654a41b34428937499ba33d817247acbb23995407bc3912a58aad1"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1791910800&to=1792515599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/59851fb29936015bb062e300ef44d32e80aae7d203ed8f5e113ce39bbc35fdb7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:59.245942+00:00",
+      "response_sha256": "0fa2c525a88e3e577b824f3f70fea83851db321a40c05edca2ed6ba4ab3b0f81"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1792515600&to=1793120399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/894b0e817824b4dee3483c18105943430a10fdd32d0b10942eac38143f5fbdfc.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:12:59.931139+00:00",
+      "response_sha256": "9721f75b88c2f0d2ebe8a857f7755426cd13106fc54ca20de3c82fe690a5c743"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1793120400&to=1793725199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/589d79ffed774a5488efd1e23c37715eb86ce3a6af0013b394f7531699dbcf86.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:01.094365+00:00",
+      "response_sha256": "8ed0e67540fcaaa22e64ba9306e22387f0f4c548e95c58ef5491a2bc6d59a13d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=15&from=1793725200&to=1794032099",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ad8a416ccde3334269784bee7a09c1c20bbd0e7127e812f361774d853e4a60d5.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:15:06.283131+00:00",
+      "response_sha256": "8f57a005e8c1cbbcf61e54a7d35cb37afcb4127fe50fb55aa6b9b78b97072f95"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=1D&from=1735689600&to=1767225599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/917b07516da2f3e62828703a36c4deeab6874f8d82e4acb0345bdd390c5720b1.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:15:07.504309+00:00",
+      "response_sha256": "9263d58de832274ded5d0be002978609002a37593525f185bee74ac8b50128e4"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD965&resolution=1D&from=1767225600&to=1794009599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/dd08acc5daa1c43e91991f449a6b380fd73e61444b72c51580c79ba32c93090c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:15:07.958344+00:00",
+      "response_sha256": "9f65e0b647b0de49c9ce173079486d871b622d50c3d1bf6f83d7ccc53e81048b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/symbols?symbol=GLD9999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f09e8b2eff252e81fb3531f30b1ed059f2b254fe6c363617764a3ea9b5dc5c9b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:04.658919+00:00",
+      "response_sha256": "83ce373189737e23ec4b2a153330e3bed15ab8ad46ecfa40f4e26bbf7d960df9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1735664400&to=1736269199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/6f94fb0ccf32a7782753e653096e3c0d1e5505935f4892603ca57c9855386c9e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:06.882740+00:00",
+      "response_sha256": "143876c6dcc3e02560f5aa908123bbeb16ac72f5044605157ca2ab0f8b05b01d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1736269200&to=1736873999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/3bb31f7722faef9bb7efbd27ca47396a203d84275fcd2d4c0a4aacffbbb547f8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:07.583380+00:00",
+      "response_sha256": "88d1e425023b08b307dc61e58d311e2fe0332af71db0e85622ce2cbcc33ad336"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1736874000&to=1737478799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/345500ca3807167e0712d73a0b86b46694e11e453b614a348367c4561e2c2305.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:08.911633+00:00",
+      "response_sha256": "bb46facc749937bdd38c378d44a1305d4382fea3dfd689416ab19bd780c20279"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1737478800&to=1738083599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/b5b9ae470900a16e807748076e93a34325017d2b279496a34f236bf23c32bc14.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:11.134524+00:00",
+      "response_sha256": "40d928ef0c613cca072e18a49a9372d114bb1712f4040d89fe0a3d387e0fb2e9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1738083600&to=1738688399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ebb22258c1f6c5acc2f99c0838a90959d682489f680d94c5e773ab98163e2721.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:11.586255+00:00",
+      "response_sha256": "94bc55a4bc67ef023f62bcd40630f0b4e2b1d88e24d70c0eaa81a81d1a231569"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1738688400&to=1739293199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ad0572bbb156f671ef3518e9dce3b9359afab1b42b3dcf866e3c32c008b324d4.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:12.037119+00:00",
+      "response_sha256": "968364ed90b2afcdbdbfcab89b7daa37f3d55c11f4252e5d20ba79afe3f5d567"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1739293200&to=1739897999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/dea9fe38d1323a33029a72df82e9784bffcb8735e81a4335e66531dad482794a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:13.251061+00:00",
+      "response_sha256": "4fa482d17b8af69e941f6a9bb66302753fcd9b2d1881415fb66d6286d54ca1bd"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1739898000&to=1740502799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/68edd37ed84e023151a23fe0725fa6d6d9f48e11ebf8d53dc4d70a4826afe7ee.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:13.705667+00:00",
+      "response_sha256": "b67b63efbeb3ddd4c31065a1ba23536cfd9207058a58bc175c6cab6dc6cc5628"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1740502800&to=1741107599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/fbf1bd1ad5f9b27216194e9853629aeb3ac5c448b7ccb3ff3a9be926986a1838.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:14.905509+00:00",
+      "response_sha256": "2d582df038b65797482bd7544be1813474da6689f8a800d04701d459a16fd076"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1741107600&to=1741712399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/aeaa78f7c526153aad196c0d9ca221d22361de85ce5141bf05d91ba44c7a7a48.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:16.136971+00:00",
+      "response_sha256": "a1acce73a98db174d8598ed5bf624a577cdf4b57370280f4ee865413e9f91f1f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1741712400&to=1742317199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c953462e4cb7625a862e85de5d78092cdb01899d26fbb45d6dffd8e3f476c203.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:16.824519+00:00",
+      "response_sha256": "2df5340c031834a23d2195d6375e26f440eb5d8ff7b4c596856789eb5f52adda"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1742317200&to=1742921999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/82ff59b5be75170199e4b9a2e1711afd313ec58e57ff8896d4db8924d476685e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:19.010999+00:00",
+      "response_sha256": "e93de2d0385ed613359cfba5e75bfaa2e51fb0f3c06760e572e9d9742358c074"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1742922000&to=1743526799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/8106a4d9024a6e3e506cc520b0abdbe8b77a2099ffed174254e9410c9d5b8a11.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:19.706832+00:00",
+      "response_sha256": "1440665c4afb5b66d404eb013b6af83852acb47886c031b31905800b9e6aac7c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1743526800&to=1744131599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ef15fa2568d3cc797d1c234787fb74da016a93be8174797750ff740ab1e5978e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:20.928557+00:00",
+      "response_sha256": "e1c00769dea92a51fa0a98c9dfe3c054fb12bf5bf6caf21e6811dcc4272efb74"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1744131600&to=1744736399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/51acffbe9afe816c2856a012d672807173b58063365208c83f98a26fb60e324a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:22.340750+00:00",
+      "response_sha256": "1a133f5d46339d290e22ddaef6383f23702c5488adab33da20239fa08994257a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1744736400&to=1745341199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d8d898e304c9938162157b9b4393baf30c3d1e5c0a492a855ac96fec31c13ec3.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:22.790751+00:00",
+      "response_sha256": "7a0d7cf0581174824b3c08e821db16db856c91036008f384be60d41bda78cfe4"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1745341200&to=1745945999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c15c2fa51508a52ccf03f3d71a0cfadd6b5301c3a1b44207d0511b8d274d97ca.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:23.474662+00:00",
+      "response_sha256": "a8f4e139b3aca7229db255e3d1ebc17ec851a5a840fddba2e93c423560478853"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1745946000&to=1746550799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1464bf8d3ff56187347ebf48ed46d9b764af23e6c6d7391b8eef53cf25da8156.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:24.635780+00:00",
+      "response_sha256": "3dcc4c75e413f7e0d133a579b78832db67b69047365a6662711f1e8551093337"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1746550800&to=1747155599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/4d1c6176795ccc797f639ad08bd62bad2974a3838c864b62037fada2c7ac81ec.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:25.920434+00:00",
+      "response_sha256": "a3853f43bed44c28a13e6e85e28bd3c9437643e9a70e3deb89e98d9757cc65e3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1747155600&to=1747760399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/5b31d3bc92c09ff2c5af0f472b6e2f5de3955b140200b70720c95684b704b2e9.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:26.601241+00:00",
+      "response_sha256": "b39a39d2d8d520c85cb095e6d1af65f8232bf231ae358376ba9e879cfae2cf69"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1747760400&to=1748365199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/3f6a2f5a4c28d349b7c105d98a84473d08e9a0a50187134fd581d993724ef5df.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:27.588858+00:00",
+      "response_sha256": "8e4381c5d2d1d6e8132ccf9f40acf0428edfb5041be3c1138553595df5922800"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1748365200&to=1748969999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/00d7b3e77f845d3c5121fe403a7b03f5f0a6e1adb6eb98b3421a275e3d512be8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:28.273769+00:00",
+      "response_sha256": "76434aedf71a69e74240df76c357c80bf11b2f6f5c70057e7c27f8d3a0681ce3"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1748970000&to=1749574799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/93af4d244c1093d6ea96719ab7e5fab3e796004cb5d8554993709111609c6301.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:28.953658+00:00",
+      "response_sha256": "724c1c18c1e0fe3c82fafb2dc3c27dde22a6deaada7e65eecc20ea4de50c8c5d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1749574800&to=1750179599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/5724272c94b825a2572396f789b8449fbf86345749a7344a37d359f03b2c2888.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:30.498378+00:00",
+      "response_sha256": "c3181b36765f05ba4b6cb8bab804836ce9f8c9f802cd95ee82bcc260615a2c1c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1750179600&to=1750784399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f11ecb4f2fc8c52fcb71db3423cdc5c9a0f1f329484a7ced1d0374c0529ab647.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:31.200347+00:00",
+      "response_sha256": "4034e243d1899e55b0e795513a4aff3c7fe4cf65967e48e50cff90827700a49b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1750784400&to=1751389199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/93f4fcb8958b6d6efeeb24a9a780dd35643117a7aff2dcf83370e8bd90120873.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:31.907908+00:00",
+      "response_sha256": "f940c5c265e2af999deff9af84b73f6acb7ad5af3b6200995779220d36cebf0c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1751389200&to=1751993999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/4eadc14a1461897082fe4d3ebb4bb5f711ca778cc43af16284f19f74b81220e9.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:32.611227+00:00",
+      "response_sha256": "ddf09735b8686f4b4be0485f1c4b123340585fd2a0eb2fee23ee65a63cfc32e8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1751994000&to=1752598799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/eebaa5a0122db67dfcc45f77ca1db3f6f90c8c513c7f1860a68e20d1551ddc34.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:33.816902+00:00",
+      "response_sha256": "c1d1746a9fa18e932996b598c8e1f8ea09c9eddaff231cb2de580a40c09bee37"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1752598800&to=1753203599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f5cc18a73beee155f97ad0a18732794244efc389c35ef13574cbcc31e300f614.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:35.003337+00:00",
+      "response_sha256": "6edd7a7a96d241d6c975f5ad47e1b1db5c4600f4cd55a851f63ad85477c99b34"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1753203600&to=1753808399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/502dffecc0ee4bd222ad53d8576f4c031ad3fc541667d390fcfcd6121d78c2a7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:35.462749+00:00",
+      "response_sha256": "6ec69ae904e5bb4f6becac6a316942363c0398dea3cbaa48c5b8fb63ee942368"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1753808400&to=1754413199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/a7b36076e9bf48e7878808ed372b78d0b3091ebd90d55df2ff2196e9cf95e609.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:35.913318+00:00",
+      "response_sha256": "74deceba17ac4b97730ae37b32261d853943030ccd1f33a0acd35989a492a66c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1754413200&to=1755017999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/47284360f4676bd40c76a03c21af183d9dcd6552b71b2a393b1e10fb98ce09f8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:36.615856+00:00",
+      "response_sha256": "61dafbe2b7284b3ef1fd3cb62f524b55c879619c4289313507d762c7f53fdc83"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1755018000&to=1755622799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/4693c18bc722d55010c1e609b20492c981a933942d772d3b2bea6dc03c061751.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:37.074062+00:00",
+      "response_sha256": "412ab153c211168a724c71374b79308d2cf9aac946bc9e5f029ba1f291394722"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1755622800&to=1756227599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/dc4fb84aa23c2e3b84341048cfb6c68179222c54091d47396494c9fa1e4be300.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:38.406699+00:00",
+      "response_sha256": "3cba72509825ac10d03321afa080adf2395470c447fcc3ed6da46efced47ea3a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1756227600&to=1756832399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/0da47f794ac257b9c590ad2a396574cc33412316b8548fd43512538e91983df7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:39.088474+00:00",
+      "response_sha256": "ac321b25c6e148aaff75eeaae912e69a441007711530f4dad031ce3026b5c660"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1756832400&to=1757437199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7cd9c4d26e4651ce1c7c3d6dd06dc32cdccd59b36dd166e9e3b38298ec292981.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:40.164532+00:00",
+      "response_sha256": "8261918024eac02820a0cf1b6d8230f14cce53714a6d35e9930651e92189fb2a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1757437200&to=1758041999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/21b68272ac943396c7e73dd01e7195d6b621d0b3295dc3ae4f61a918cb590be3.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:40.856851+00:00",
+      "response_sha256": "e54a23754c52babe9b6e98333b8346493347572b8a4b0a36f7617e407b15b841"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1758042000&to=1758646799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/28ee9a24bc7467401e84fb361dc7fb4b4b73b05b549e9960426adff732017be5.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:41.307303+00:00",
+      "response_sha256": "8b503c6c8d4dd8e8d2392eb523cb1270b81bcea9e7e7a36b098c8e19b4d54683"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1758646800&to=1759251599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c0519756dfe47fe7eeb883b755e9784ec7d650a455c8c2e40bf87e3dd5841ce1.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:42.513235+00:00",
+      "response_sha256": "805465026d164416dae96d74fdc49c1d2d655b304ff94a334bcd10ffdf78c32a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1759251600&to=1759856399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/492b45fb33399cc05e8a518b349ae40f652834424da2ce17a726f82d0a7b3fc9.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:43.205819+00:00",
+      "response_sha256": "2b523126496aac40df996a20e58b1c882a4c25e492e0cd0e0eb3c0dd28795580"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1759856400&to=1760461199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/b9131a57533fce2f95092b726a90d7536739cb5a054a729538867482e3f29ad2.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:43.892742+00:00",
+      "response_sha256": "2eff5e419b170cb5a3971c686c934915ad66b84a617b807bea380745d20d7b27"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1760461200&to=1761065999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/3b299fd5dea53859830d5394369cb2d588158b574d2b102fbdd568255a75a419.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:45.070093+00:00",
+      "response_sha256": "4ae50a1dbce69a38e9b14bc5a68b77f141e6070a7af70bd547e778b332fbea76"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1761066000&to=1761670799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/9719d4a91a60ef0233a4e4c1024d6afcba28ee327adfc68ffb59b0dfcba6d690.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:45.516374+00:00",
+      "response_sha256": "a549ee2b8fffdf34df78211141ee97d356153b902cb0efadce27cdf9c9b7a3c4"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1761670800&to=1762275599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c62138c0fc56062d8b2b34c1132ac33b1cea4ecd817e5cc80224cb20e9db2bf3.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:46.214339+00:00",
+      "response_sha256": "970bac3302b76a6cf9ce9a15ca368cfbf9d4450e0cc52c1d97036fdad55381ac"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1762275600&to=1762880399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/7617e408c13142ed5dec890cc1ccaee035b37c97cb17bc8690acb97a916b6d1c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:47.535257+00:00",
+      "response_sha256": "9ce2b44b002012929aeea32af5b5cab0fa2cca3619b47bb9a06cd00e7cddb880"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1762880400&to=1763485199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/b59b7204e0fe9cf61ebe9475e82b64a50af42460624c6e7bec4251f19bb35ae7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:48.758601+00:00",
+      "response_sha256": "fda1ea8a4c253202f0c9229283070a216b54b6305666ed2f60ffef975613f487"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1763485200&to=1764089999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d1d3f4192de066f73f717bee5db7e79d3fa7d76e47bfbce3405c9a71f38637a7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:49.442551+00:00",
+      "response_sha256": "ca7f5d02a4f469118038cee7a8e4bae48aacb9c91b0ef1e6f62a2a582954ab17"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1764090000&to=1764694799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/04d4fb0a4607cc40c992af0a404675413a643d938670633efb7b7184a4e0018f.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:50.149741+00:00",
+      "response_sha256": "9fc510ef054e663c9f4d2d299f974847a2bc0fa9aecb832201a469ce5cf82e52"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1764694800&to=1765299599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/9d8c1cbaef6c1eefb5460255fd58ea5641a0a30414ecf338603373e3c71f96e7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:51.339130+00:00",
+      "response_sha256": "9fb83659d9c55e73823d42831852b72d42e24ed5d6a63093cc1fd524c8d53e3f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1765299600&to=1765904399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c2706eff82a24af5a1400a71d45f2b033f80536a8fc0615d5e37267775e6434e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:52.738617+00:00",
+      "response_sha256": "4d87f3fef57e375d51d60333f4dd750c4e1ed098ee334f1789e71183aecfb699"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1765904400&to=1766509199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d9d7d070d623fbcdc22dc53a222e07dd3d65b25885b5d8c9a9ab052946570dca.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:53.430501+00:00",
+      "response_sha256": "8e70b2116042a54c665d99027c1424ec9639c8a993e408fbb55edd3c986063bf"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1766509200&to=1767113999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/67d85e0eef552e029d7ce6db3adfe891dcc565b308626f917c7dda7f2162ff8f.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:54.556237+00:00",
+      "response_sha256": "437ecc27f197716a92914fda73a2861ba26b9e1e13b122c73d50318ccc9b3aee"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1767114000&to=1767718799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/b6cc76a5a0421cb8299478a3e19c1dd678ea8ef7be1f2b0dd415e8e094c23a2f.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:55.008028+00:00",
+      "response_sha256": "3b0edd1d7ae3b1bcf4159d9bb5fa2b050c51e4ad4666e4cd0dd21b3b1d4dd220"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1767718800&to=1768323599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/87e5bc798c0a6ffc1aac627876c59fe63faa9e13c2029ffb799bcc39bb9d2c1c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:55.718675+00:00",
+      "response_sha256": "f4ce6618070c93f22c18cc75763529f3004bf5c014d469a596bd50e367948f64"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1768323600&to=1768928399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2e30c2f1c68dc1f41225464c1297b4b50e2d3aded09820d98100ccba594f7ee4.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:56.915235+00:00",
+      "response_sha256": "63201e0e5b7547a5d5f431a9da7c973896cb07ca19532d07caea243f8d68e4e0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1768928400&to=1769533199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ba37d611d3da6a42207ab94baef50a37cbf745a17ce901cc51825757af0e0524.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:57.602292+00:00",
+      "response_sha256": "946b52d07e223e8a1ba611b3c612e790bc73f1afdc959d960f41d552f632cfb7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1769533200&to=1770137999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/e163fe8b68b0d772ff2d888b7e2713a8c9ab8cee63c4b6aadbd78a01064fd861.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:58.294607+00:00",
+      "response_sha256": "a8b18650cc3d520773003438c8ae15733b1f91729b7463b9f90cd0eadea39456"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1770138000&to=1770742799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/55a18a70ddbdfbab821be46e127e226be828ea071a6015f1ba0030b2da0a53b5.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:59.017538+00:00",
+      "response_sha256": "44f86572321ff50553ee61bc1e978501a223d8f9c6a40f5231bd29b49fec878f"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1770742800&to=1771347599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/a5e083dc7403eecb12637989a8d1c46539fbf04874655fef5271a06bd5f9b9a9.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:13:59.738409+00:00",
+      "response_sha256": "d2663222bee4b489ecc2fd4515e2e818238cf9aa35a0f18e2aae4af7660cce93"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1771347600&to=1771952399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/21f66c59d3209430329a79df8f42445eb100e574e11d56be5ef08ede6cf9b892.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:00.457533+00:00",
+      "response_sha256": "86dad85dcfd4d15abef1d69ade682b457660033bffb1aad842ea80815e40c76b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1771952400&to=1772557199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/31184053a3ed4dabdf75e8787e363b906d5a61937bc142d3eb916c9ac723d9de.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:01.171729+00:00",
+      "response_sha256": "3f149db4041b783dd31e9dcb5f4c023fc30616b6e8f60bedb8e4ada177c82a25"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1772557200&to=1773161999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f35ea51cb3f5d6f85fca344d24bcc4830a83cd1276852aa5b56570e5c2fbbe97.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:01.888345+00:00",
+      "response_sha256": "f5fc4ccb5a3c5eb06d6707f11b94a8d7d98d8ed54d03196aec7f3722d1a22e87"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1773162000&to=1773766799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ed43a47f21a8709b10d3e8ee9f4f3ecf5e6c9779694945da15e476ca1469356c.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:03.171504+00:00",
+      "response_sha256": "3c19fd5fec1a40089560493fb57658939dc85b2b044cb127e5a5d9e33a432753"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1773766800&to=1774371599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/aef56af9a361cfc38fae0cb5b32a7ad2275ec151d58139173a2562103fa37b6e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:06.212761+00:00",
+      "response_sha256": "ccbd70cedf5f67e9c082a8f93d427e72e122f75a67bdf3db49b338c33d2b9a87"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1774371600&to=1774976399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2ba7b48cf842f135d5d11a7eca26dae2b4889e32ff0d0791c01d36613e6851e8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:07.829944+00:00",
+      "response_sha256": "376c47d10dbc4e7ff24ef8fc8a49d5173e0a37ee5c5536118375baf28e5938f6"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1774976400&to=1775581199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/8ecd771af01ca28f5e2d886a0c5838ff3beb1a8be96dc433473fd3ce24baae6f.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:08.585067+00:00",
+      "response_sha256": "33be34c25637d090b8939e4db984287bc2d19d990b1e6653d6035c038608b4c0"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1775581200&to=1776185999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/f465c77d635667068a4cd3445f5910717edd53b10cc77c96ac47f7ddd2762e8b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:09.835630+00:00",
+      "response_sha256": "c2dcb1e159763ff81bac6412427e75e95f6b472e07610062ed79663070cd3ece"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1776186000&to=1776790799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/47a40217adcc6dcecb64fd5c6df0158942017159a6d0d37c48c72c668dd35d95.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:11.114775+00:00",
+      "response_sha256": "fc515176e1a61dbd5955e95d0d388015c942e6ed68020e0db38bd4c1b0e0cbbf"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1776790800&to=1777395599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/e874bf1d48cdbd6422d65790a84a9ff0b6a4497378121df77b124b50b312d6d8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:12.075388+00:00",
+      "response_sha256": "6cdc01704c4fa1ba0ba2a3b5090000a7192c77fa5746aa9eb9592030cd016626"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1777395600&to=1778000399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/610d23cdadcc27d7cb2b7ceb073452746fd596a2428867a67af06d429f1ada34.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:13.258337+00:00",
+      "response_sha256": "20eb5f5346e3782ee178d5cc8255835233e23a608fdeffa3a24042d896df350a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1778000400&to=1778605199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/0419ffe83a7b454046e2a0ba5b58278029abac72afac7e502019bbc5ce7b9d7b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:14.473502+00:00",
+      "response_sha256": "8adc4bda27400fd4a11296473872a5cfcbc520c9805f1a16b227944623e7bcd9"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1778605200&to=1779209999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/462e086b3f7b0dcd76c64c7dd8d42eacca84a3dcd1355a56cec85da4484b05da.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:15.186452+00:00",
+      "response_sha256": "25864b177d9594074eb2f2ff1d10ffd486d8bf7f1466f1982728c26f06d4f132"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1779210000&to=1779814799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/75c644b1699390a9d67c3b8aa62a25f99b7f8ff6325e2016eeda268abcdf59e2.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:15.896759+00:00",
+      "response_sha256": "8e1a046c960fab888a7472ef4150c0057c370bc65501b605b64c74cbbef81cbd"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1779814800&to=1780419599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/79c4eaec3bd2c467765e4220e753915d9e5c0a54a19cbcddaefb4fcb4fc6fb92.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:16.608935+00:00",
+      "response_sha256": "849c6c07b9f74f65105ad2eb01a0ec324893a081040985cb2a030b9254afd648"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1780419600&to=1781024399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/056127dffe0e70cbed34208765a9badbe450962636dcd0f13e2f2e896c943960.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:17.793693+00:00",
+      "response_sha256": "069bf692c224ffabcb7c92803dcce80a1ef5504983bfb595057f239ce854e7fe"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1781024400&to=1781629199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/fb1c788e9ecaf42e80d8ca8b55f6855f546f304821d2d04d07e360f65e872d73.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:19.003955+00:00",
+      "response_sha256": "fb0d437b3d211189bb074c120b8afaeac62f39e426390d469e43af3d1728a04b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1781629200&to=1782233999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/324798ae15ba197e396c467e4f9828462d378e32c6db6374fed85f13884a6b1a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:19.704413+00:00",
+      "response_sha256": "6733414545ec37c3f1246edaced18287395fe0fa83b68eeb33a8056887e84181"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1782234000&to=1782838799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/13018228a2c0aecc8083d78ca39d4d6d8c96d9df0111f99e4e6a3cf873a4c4c7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:20.413944+00:00",
+      "response_sha256": "53db249a72402155db2c235da5e2efb15cead4cdeeab30e192d60cece8abca7b"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1782838800&to=1783443599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1278eaf59199adc48d86b23e54a33984e2c618a22cd9cc36b891aa1c91e782ec.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:21.585918+00:00",
+      "response_sha256": "d6e8647ff63f051015d2896e7badc8335889c06bc8dd745e7733ac7f6b2757e6"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1783443600&to=1784048399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/de41f62debf6d0e892484c6bc4194780b50b7b5cb7ded696d25c8936d679385f.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:22.275502+00:00",
+      "response_sha256": "5f54b76d697ef67e3fc997ba390c3081343e61d1fb8e4025805af9b9c5012410"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1784048400&to=1784653199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c3a0a7c49c273342297da7733545bb7889cc9cb016e81934383e32bb20e7e01a.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:24.572556+00:00",
+      "response_sha256": "cf7f98f2f993b94879a09526871e03e32aeca5054b8237b53a38aeb4980a2071"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1784653200&to=1785257999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/09f76736231b31d4a176b55c5fe10f75372024cf88ee6648695b700ea49c139b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:25.255367+00:00",
+      "response_sha256": "1b73eb8b59827add38f33b962b138e155daf9ae971780c2d2eba0b8282bbe6b8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1785258000&to=1785862799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/26b441aaa17d4801943b32498e0c4cb36cb62d65fb2bf4d807b7ae4a39dc7436.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:25.705971+00:00",
+      "response_sha256": "8268d470461b6e6152a698b6e8738215f1c7f4e14dcaa678863dc79f634b4056"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1785862800&to=1786467599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/e813fc9d8a5e81c6e8886d52c11899a106f4e622eb3781195eda5061edd5e4c4.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:27.339479+00:00",
+      "response_sha256": "e7defa38484bbefcf42ad18d6ff259ecd04f9370fdd950008ed197c84b24a76e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1786467600&to=1787072399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ae27bd39668cff805a2b30ec30feaa1fe92726ee110d9935e6859f05f9929101.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:28.052965+00:00",
+      "response_sha256": "479dafb86735c5d84f161d02cf085ff4a822924c9421affd5b213ba28f18fc16"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1787072400&to=1787677199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/bd778dbb801a4aac44a93615fcea33bc76cee3004da09cdcff5e235bd3d1403d.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:28.737994+00:00",
+      "response_sha256": "112ad777a21336718a18cdaf1d91d2a53a09c5721bf4561a171ed223716617f1"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1787677200&to=1788281999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/cd0a91e37626c57d39d642cf18ecad02356a0d4fcd8356e681bd1c695d72772e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:29.978634+00:00",
+      "response_sha256": "ca5ee9e047d3e63c69dea06d1a969b98216ac95e5fbe6e82ef2a34e2aa1eb6fb"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1788282000&to=1788886799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/35c2806254d9d014f39549eb3dc7f15b564340f5b3f257279200aaeab00efc54.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:30.424545+00:00",
+      "response_sha256": "c9f810ab3fcb1f0203115541b834039a964ea734667cff4c5c973f632aba2954"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1788886800&to=1789491599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/daedfea018f7e4f2ef87ad742053e4bd3807003743ccb8b2cb879ec99f85da1d.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:31.605111+00:00",
+      "response_sha256": "9e060bfe58c8cc05c1cf7bb390d941d28b9afa360b060f153cdf58fdc420053d"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1789491600&to=1790096399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/1ace9cbbd805f7e633fc57a17d7604c1a57431d19ef56b992f416b62d135e85b.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:32.326516+00:00",
+      "response_sha256": "fc1d0a1e1437d21f6eedea5989506c623fbcdf93cf8a0d8ef720a5a89db07d80"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1790096400&to=1790701199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/962a0b4d4de62e5a93cfda6891cd286f218c1369ed6d1d89171d2c5a497874c8.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:33.019053+00:00",
+      "response_sha256": "70bbaf6d0fa495eadc5ff19887540792becd622786e025e8806bba247697780a"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1790701200&to=1791305999",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c47380e0683ff7590790ef2b9f50a2302eac8fe6b690f043a10a35374bb27ff0.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:34.216940+00:00",
+      "response_sha256": "3153c39bc39b0c54e475e2311a9fee0bbc75a25dbe5e2d7e4bf2212212bce8a7"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1791306000&to=1791910799",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/2821179654bd0397995b6cc418593e55c6a6c0c9da76c77e90a7dd669adcf7c4.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:34.902035+00:00",
+      "response_sha256": "89ef5abba3cba920444510c8a55b8dc69befcc3985386688779b73cd95a7f45e"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1791910800&to=1792515599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/ae008e3ed5aeaead8ede172e09823d2c1e5ceaaa5cdd04d7ea610e7ad9e4281e.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:35.344871+00:00",
+      "response_sha256": "5b6dacf038bfdfcb68604ec6e0fd7ba9e5ecd9c674d957458b04230dd788b5ff"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1792515600&to=1793120399",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/bf3dd51354a15fe8ed50c63bcd7b9e98172e5c5d03d92b177ce6b89c549f4827.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:36.036680+00:00",
+      "response_sha256": "20523a484978a0fb5ff380bdb2faed9f3d00063dc102a44ab8345872905950b8"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1793120400&to=1793725199",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/c4ea8c8df2a462f7d7d2d9ec77d8db104e2f16b5698140729da3c1bc67ad70e7.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:14:36.724423+00:00",
+      "response_sha256": "7a8f774e6e85dbf082baf5869915380055da143eeb14785ddf8204d49e03b7bf"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=15&from=1793725200&to=1794032099",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/71a285a0931969582761f3466a2c992661653332568f7de41960806957f590d0.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:15:08.784970+00:00",
+      "response_sha256": "c223a70111a4aed34b3bda68efd1a1babb0ec5645fa28dace50b564aa49605df"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=1D&from=1735689600&to=1767225599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/630c703ad365922eeabad787206566979aef3fc265986108d0bc2af1c4452746.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:15:10.696262+00:00",
+      "response_sha256": "ac34b88227a3984197e324ea9a42e6f6f0b7b705aeb1861e2fcf6861d2d59e4c"
+    },
+    {
+      "url": "https://tradingview.mtsgold.co.th/mgb/history?symbol=GLD9999&resolution=1D&from=1767225600&to=1794009599",
+      "cache_file": "/workspace/tidewatch_wiki/research/mts_gold/data/raw/d7eb5fd02387f081e0285fedb30a725818e8dda921a1679aa7573217c718191d.json",
+      "cache_hit": true,
+      "fetched_at": "2026-11-07T06:15:13.006081+00:00",
+      "response_sha256": "2c2be76335d238cc39a524ec73be189d40743a6d4f84374af987c5bbe3e2236c"
+    }
+  ]
+}

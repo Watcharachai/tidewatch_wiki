@@ -1,0 +1,85 @@
+{
+  "source": "https://tradingview.mtsgold.co.th/mgb",
+  "config": {
+    "supports_search": true,
+    "supports_group_request": false,
+    "supports_marks": false,
+    "supports_timescale_marks": false,
+    "supports_time": true,
+    "exchanges": [
+      {
+        "value": "",
+        "name": "Exchanges",
+        "desc": ""
+      },
+      {
+        "value": "MTS",
+        "name": "MTS",
+        "desc": "MTS"
+      }
+    ],
+    "symbols_types": [
+      {
+        "name": "All Types",
+        "value": ""
+      },
+      {
+        "name": "Spot",
+        "value": "Spot"
+      }
+    ],
+    "supported_resolutions": [
+      "1",
+      "5",
+      "15",
+      "30",
+      "1H",
+      "4H",
+      "1D",
+      "1W",
+      "1M"
+    ]
+  },
+  "symbols": {
+    "GLD965": {
+      "name": "GLD965",
+      "description": "Gold Thai 96.5",
+      "type": "spot",
+      "currency_code": "THB",
+      "expired": false,
+      "exchange-traded": "MTS",
+      "exchange-listed": "MTS",
+      "minmov": 1,
+      "minmove2": 0,
+      "pointvalue": 1,
+      "pricescale": 1,
+      "session": "0700-0300:34567",
+      "timezone": "Asia/Bangkok",
+      "has_intraday": true,
+      "has_daily": true,
+      "has_no_volume": 1,
+      "ticker": "GLD965",
+      "visible_plots_set": "ohlc"
+    },
+    "GLD9999": {
+      "name": "GLD9999",
+      "description": "Gold Thai 99.99",
+      "type": "spot",
+      "currency_code": "THB",
+      "expired": false,
+      "exchange-traded": "MTS",
+      "exchange-listed": "MTS",
+      "minmov": 1,
+      "minmove2": 0,
+      "pointvalue": 1,
+      "pricescale": 1,
+      "session": "0700-0300:34567",
+      "timezone": "Asia/Bangkok",
+      "has_intraday": true,
+      "has_daily": true,
+      "has_no_volume": 1,
+      "ticker": "GLD9999",
+      "visible_plots_set": "ohlc"
+    }
+  }
+}

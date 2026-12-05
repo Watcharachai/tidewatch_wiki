@@ -1,0 +1,13 @@
+candidate,sources,formula,priority,caveat
+local_global_fx_gap,"GLD965,XAUUSD,USDTHB",r_local-r_xau-r_fx,high,FX daily and delayed; compare common windows
+purity_divergence,"GLD965,GLD9999",r_965-r_9999,high,No absolute physical conversion assumed
+paxg_gold_gap,"PAXGUSDT,XAUUSD",r_paxg-r_xau,high,USDT basis and asynchronous quotes
+volume_confirmed_momentum,PAXGUSDT,return*log(volume/trailing_mean),high,Past-only denominator
+taker_imbalance,"PAXGUSDT,BTCUSDT",2*taker_buy_volume/volume-1,high,Null at zero volume
+gold_btc_activity,"PAXGUSDT,BTCUSDT",paxg_turnover/(paxg_turnover+btc_turnover),high,Venue-specific USDT turnover share
+equity_breadth,"SP500,Nasdaq,Dow,Russell2000",mean standardized daily returns and dispersion,medium,Fit scales train only
+equity_rotation,"Nasdaq,SP500,Russell2000",r_nasdaq-r_sp500; r_russell-r_sp500,medium,Distinct daily observations
+risk_aversion,"VIX,gold,equities",gold_momentum*delta_vix,medium,Lagged daily context
+yield_curve,"US10y,US2y,US3m",yield10-yield2; yield10-yield3m,high,Percentage points; nominal yields
+gold_rates,"gold,US10y",gold_momentum*delta_yield10,medium,Daily availability assumption
+liquidity_stress,PAXGUSDT,abs(return)/quote_volume,medium,Zero and outlier handling fitted train only
